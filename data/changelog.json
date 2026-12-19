@@ -1,6 +1,103 @@
 {
   "entries": [
     {
+      "version": "0.60.1",
+      "date": "2026-12-13",
+      "title": "Javítás: a játék elindul",
+      "items": [
+        "Javítva: a 0.60.0-ban az Indítás gomb megnyomása után a játék nem indult el, a launcher az „A játék indul...” lépésnél megakadt",
+        "Javítva: a „Magas” folyamat-prioritás most már valóban érvényesül"
+      ]
+    },
+    {
+      "version": "0.60.0",
+      "date": "2026-12-13",
+      "title": "Sokkal több FPS, okosabb beállítások",
+      "items": [
+        "Előkészítettük a belépést eredeti (Microsoft) Minecraft-fiókkal – a gomb egyelőre „Hamarosan” jelzéssel látszik, a Microsoft jóváhagyása után kapcsoljuk be",
+        "Okosabb memória- és Java-beállítások: erős gépen alacsony késleltetésű szemétgyűjtő, a 26.3-on kisebb memóriaigény – kevesebb akadás és lagspike",
+        "A játék magasabb prioritást kap a Windowstól (a Teljesítmény fülön állítható: Normál / Magasabb / Magas)",
+        "Grafikai előbeállítások: Maximális FPS, Kiegyensúlyozott és Szép grafika – egy kattintással beállítja a látótávot és a grafikai opciókat",
+        "Új beépített optimalizálók: BadOptimizations, Enhanced Block Entities, ScalableLux és gyorsabb nyelvbetöltés az új verziókon; FPS Plus, Menu FPS Unlocker és Ksyxis az 1.8.9-en; a régi verziókon bekapcsolt VBO",
+        "Összeomlás-elemző: ha a játék leáll, a launcher megmondja a valószínű okot (kevés memória, videókártya-illesztő, sérült fájl, ütköző kiegészítő) és egy gombbal a megoldáshoz visz",
+        "A Teljesítmény fülön látod a géped adatait (processzor, szálak, memória) és hogy melyik beállítást használja a launcher",
+        "Gyorsbillentyűk: Ctrl+Enter indítás, Ctrl+, beállítások, Ctrl+1…6 a menüpontok",
+        "Javítva: ha egy kiegészítő már a kliens része, nem töltődik be kétszer"
+      ]
+    },
+    {
+      "version": "0.59.1",
+      "date": "2026-11-29",
+      "title": "Mind az 5 verzió egy sorban",
+      "items": [
+        "A kezdőlapon, a „Melyik verziót válaszd?” ablakban és az első beállításnál mind az öt verzió egymás mellett fér el, kisebb launcher-ablakban is",
+        "Javítva: 26.3-mal is fel lehet lépni a szerverre (eddig a Lobby „invalid_public_key_signature” üzenettel bontott)"
+      ]
+    },
+    {
+      "version": "0.59.0",
+      "date": "2026-11-28",
+      "title": "Új verzió: Minecraft 26.3",
+      "items": [
+        "Megérkezett a SolarClient a legújabb Minecraft-verzióra, a 26.3-ra: a verzióválasztóban már elérhető, a modulokkal, a HUD-dal, a kiegészítőkkel, a Ruhatárral és a saját éggel együtt",
+        "A 26.3-hoz a launcher automatikusan letölti a szükséges Java 25-öt és a kliens fájljait",
+        "Javítva: az Indítás gombon nem villan fel többé néhány pixeles hiba, és rámutatáskor a fénye nem csúszik rá az alatta lévő gombra"
+      ]
+    },
+    {
+      "version": "0.58.1",
+      "date": "2026-11-26",
+      "title": "Javítás: Barátok ablak mérete",
+      "items": [
+        "A Barátok ablak kisebb launcher-ablakban vagy sok baráttal sem lóg ki a képernyőről – a lista az ablakon belül görgethető"
+      ]
+    },
+    {
+      "version": "0.58.0",
+      "date": "2026-11-26",
+      "title": "Barátok és chat a launcherben",
+      "items": [
+        "Új Barátok gomb a fejlécben: látod, ki van a játékban, ki a launcherben, és mikor volt fent utoljára",
+        "Csevegés a barátaiddal közvetlenül a launcherből – ha épp a játékban vannak, ott is megkapják az üzenetet, a játékban írt /fr msg üzenetek pedig itt is megjelennek",
+        "Barátkérések küldése, elfogadása és kezelése, olvasatlan-jelzés és értesítés új üzenetnél",
+        "Képek: egy gombnyomással a vágólapra másolhatod a képernyőképeket (a képen lévő gomb, a nagy nézetben a Másolás gomb vagy Ctrl+C)",
+        "Javítva: egy hosszú felhívás már nem lóg bele a kezdőlapi verziókártyákba"
+      ]
+    },
+    {
+      "version": "0.57.1",
+      "date": "2026-11-22",
+      "title": "Új Solaryn-logó",
+      "items": [
+        "Megújult a Solaryn logója: a launcherben, az ablak- és tálcaikonon, a betöltőképernyőn (animálva), valamint a kliens főmenüjében és betöltésében is az új embléma és felirat látszik"
+      ]
+    },
+    {
+      "version": "0.57.0",
+      "date": "2026-11-13",
+      "title": "Kliens-jutalmak: PrémiumPont a SolarClienttel töltött időért",
+      "items": [
+        "Új a Statisztika lapon: Kliens-jutalmak – a SolarClienttel töltött játékidőért, napi sorozatokért, hosszú menetekért és a játékmódok felfedezéséért PrémiumPont jár, amit a szerver automatikusan jóváír",
+        "A jutalmaknál látod, mennyi hiányzik még a következőig, és mennyi PP-t szereztél már",
+        "A Solarynra mostantól sima Minecrafttal is fel lehet lépni, de a SolarClienttel nem kell jelszót írnod a játékban, és csak itt gyűlnek a kliens-jutalmak"
+      ]
+    },
+    {
+      "version": "0.56.0",
+      "date": "2026-11-07",
+      "title": "Ruhatár és a karaktered a főmenüben",
+      "items": [
+        "A főmenüben nagyban látod a karakteredet a teljes skineddel, köpenyeddel és kiegészítőiddel – egérrel forgatható, a fejével követi a kurzort",
+        "Új Ruhatár: a kiegészítőidet a kliensen belül is fel- és leveheted, a Center megnyitása nélkül; a változás azonnal látszik minden szerveren",
+        "Ruhatár: kategóriák, 3D-ben forgó kiegészítő-kártyák ritkaság szerinti színekkel, és próbafülke – ha egy kártya fölé viszed az egeret, a karaktered rögtön felveszi",
+        "A Ruhatár a főmenüből és a Shift menüből (a profilkártyára kattintva) is megnyílik",
+        "Javítva: a főmenüből megnyitott Shift menüben most már a saját skined feje látszik",
+        "Javítva (1.19.4): a \"Chat message validation failure\" lecsatlakozás, ami akkor dobott ki, amikor valaki más írt a chatbe",
+        "A launcherből egyszerre több Minecraft is indítható (akár különböző fiókokkal)",
+        "Javítva: a Fiókok ablakban újra működik a „Fiók hozzáadása” gomb"
+      ]
+    },
+    {
       "version": "0.55.0",
       "date": "2026-11-03",
       "title": "Zene modul, sebzésszámok és Flashback",

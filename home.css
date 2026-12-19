@@ -74,14 +74,21 @@ main, .sec, .hero, .foot, .foot > .wrap { pointer-events: none; }
 .mode-name + p { margin-top: 0; }
 .modes-wipe { position: absolute; z-index: 1; display: none; image-rendering: pixelated; pointer-events: none; }
 .modes-wipe.on { display: block; }
-.modes-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; padding: 4px; background: var(--edge); }
-.mode-tab { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 64px; padding: 8px 12px; color: var(--text-dim); background: var(--panel); box-shadow: inset 0 2px 0 var(--hi), inset 0 -2px 0 var(--lo); transition: background-color .1s, color .1s, transform .07s; }
+.modes-tabs { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 2px; padding: 4px; background: var(--edge); }
+.mode-tab { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 78px; padding: 10px 6px; color: var(--text-dim); background: var(--panel); box-shadow: inset 0 2px 0 var(--hi), inset 0 -2px 0 var(--lo); transition: background-color .1s, color .1s, transform .07s; }
 .mode-tab .px-ico { width: 32px; height: 32px; color: var(--c); --ico-accent: var(--c); }
-.mode-tab b { font: 400 16px/1.15 var(--f-block); color: inherit; }
+.mode-tab b { font: 400 15px/1.15 var(--f-block); color: inherit; white-space: nowrap; }
 .mode-tab:hover { background: var(--panel-2); color: var(--text); }
 .mode-tab:active { transform: translateY(2px); }
 .mode-tab.active { color: #101014; background: var(--c); box-shadow: inset 0 2px 0 color-mix(in srgb, var(--c) 68%, #fff), inset 0 -4px 0 color-mix(in srgb, var(--c) 62%, #000); }
 .mode-tab.active .px-ico { color: #101014; --ico-accent: #101014; }
+
+/* Játékmód-fülek: Hamarosan-jelzés, méh-ikon (2026-12-19) */
+.mode-soon { display: inline-block; margin-left: 6px; padding: 2px 8px 1px; font: 400 11px/1.3 var(--f-block); letter-spacing: .04em; color: #101014; background: var(--c); box-shadow: inset 0 -2px 0 color-mix(in srgb, var(--c) 62%, #000); }
+.mode-tab-soon { position: absolute; top: 4px; right: 4px; padding: 1px 4px; font: 500 9px/1.2 var(--f-text); font-style: normal; letter-spacing: .03em; text-transform: uppercase; color: var(--c); background: rgba(0, 0, 0, .35); }
+.mode-tab.active .mode-tab-soon { color: #101014; background: rgba(255, 255, 255, .35); }
+.ico-bee .px-ico, .mode-tab:not(.active) .ico-bee .px-ico { --ico-accent: #2b1d07; }
+@media (max-width: 1180px) { .mode-tab b { font-size: 13px; } .mode-tab .px-ico { width: 28px; height: 28px; } }
 
 /* ---- Kliens --------------------------------------------------------------------------------------- */
 .client { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 40px; align-items: start; }
@@ -233,7 +240,9 @@ main, .sec, .hero, .foot, .foot > .wrap { pointer-events: none; }
   .mode-shot { position: relative; inset: auto; aspect-ratio: 16 / 9; }
   .mode-body { width: auto; margin: 0; box-shadow: inset 0 2px 0 var(--hi), inset 0 -2px 0 var(--lo); }
   .mode-name { font-size: 32px; }
+  .modes-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .mode-tab { flex-direction: column; gap: 4px; min-height: 56px; padding: 6px 2px; }
+  .mode-tab-soon { display: none; }
   .mode-tab .px-ico { width: 24px; height: 24px; }
   .mode-tab b { font: 500 10.5px/1.1 var(--f-text); }
   .log-entry summary { grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; }

@@ -12,7 +12,7 @@
 
     // ---- Felirat az égi betűk mellett ------------------------------------------------------------
     const SPLASH = [
-      'Saját anticheat!', 'Nem Pay2Win!', '100% ingyenes!', 'Saját kliens!', '60 BedWars-aréna!', 'Van zene modul!', 'Rajzolj célkeresztet!',
+      'Saját anticheat!', 'Nem Pay2Win!', '100% ingyenes!', 'Saját kliens!', '60 BeeWars-aréna!', 'Méhháton repülés!', 'Kilenc játékmód!', 'Már 26.3 is!', 'Van zene modul!', 'Rajzolj célkeresztet!',
       '200+ bővítmény!', 'Falfutás!', 'Igazi labda!', 'Dalszöveg az égen!', 'Bibircsók a legjobb!', 'Magyar közösség!', 'Nyomd meg a T-t!', 'Üstökös-zuhanás!'
     ];
     const splash = $('#heroSplash');

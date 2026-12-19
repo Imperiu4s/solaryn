@@ -189,3 +189,5 @@ main, .sec, .foot, .foot > .wrap, .page-head, .page-head > .wrap { pointer-event
   .sn-plus { font-size: 32px; }
   .sn-price { padding: 18px; }
 }
+
+.rules-soon { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; vertical-align: middle; color: var(--text-faint); border: 1px solid currentColor; opacity: .85; }

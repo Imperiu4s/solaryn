@@ -243,6 +243,7 @@ main, .sec, .hero, .foot, .foot > .wrap { pointer-events: none; }
   .modes-tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .mode-tab { flex-direction: column; gap: 4px; min-height: 56px; padding: 6px 2px; }
   .mode-tab-soon { display: none; }
+  .mode-tab b { white-space: normal; overflow-wrap: anywhere; text-align: center; }
   .mode-tab .px-ico { width: 24px; height: 24px; }
   .mode-tab b { font: 500 10.5px/1.1 var(--f-text); }
   .log-entry summary { grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 10px; }
@@ -272,3 +273,5 @@ main, .sec, .hero, .foot, .foot > .wrap { pointer-events: none; }
 @media (prefers-reduced-motion: reduce) {
   .hero-splash.on { animation: none; }
 }
+
+@media (max-width: 420px) { .mode-tab b { font-size: 9.5px; letter-spacing: -.01em; } }

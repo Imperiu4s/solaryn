@@ -33,7 +33,7 @@
     <meta name="twitter:image" content="https://solaryn.hu/assets/og.png?v=20261122">
     <link rel="preload" as="font" href="../assets/fonts/solaryn-block.woff" type="font/woff" crossorigin>
     <link rel="stylesheet" href="../block.css?v=20261106b">
-    <link rel="stylesheet" href="../docs.css?v=20261106b">
+    <link rel="stylesheet" href="../docs.css?v=20261219a">
     <script src="../theme.js?v=20261106"></script>
 </head>
 
@@ -395,76 +395,125 @@
                         <p class="panel-lead">Az általános és a chat-szabályok minden játékmódban érvényesek. Az alábbiak
                             kifejezetten az adott játékmódra vonatkozó, kiegészítő szabályok.</p>
 
-                        <h4 style="color: var(--acc-kingdoms);">👑 Kingdoms</h4>
+                        <h4 style="color: #ffd23f;">👑 Kingdoms</h4>
                         <ul class="rules-list">
-                            <li data-n="4.1">Egy karakter egyidejűleg csak <strong>egy királyságnak</strong> lehet a tagja -
-                                a kettős tagság (pl. beépülés kémkedés céljából másodfiókkal) szabályszegésnek
-                                minősül.</li>
-                            <li data-n="4.2">A királyság vezetője felelős azért, amit a tagjai a királyság nevében,
-                                szervezetten tesznek.</li>
-                            <li data-n="4.3">Tilos az ún. "spawn camping" - egy másik királyság spawn- vagy
-                                core-pontjának folyamatos, a kilépést/visszatérést ellehetetlenítő ostromlása.</li>
-                            <li data-n="4.4">A királyságok közti diplomácia (szövetség, hadüzenet) kizárólag az in-game
-                                rendszeren keresztül érvényes - egy szóbeli megállapodás megszegése önmagában nem
-                                staff-ügy, azt a királyságok egymás közt rendezik.</li>
-                            <li data-n="4.5">Tilos a staffot arra kérni, hogy avatkozzon be királyságok közötti csatákba
-                                vagy kereskedelmi vitákba - kivéve, ha az általános szabályok valamelyike sérül.</li>
-                            <li data-n="4.6">A királyság nevében, címerében, leírásában és az épületekben ugyanazok a
-                                tartalmi szabályok érvényesek, mint a chatben (nem lehet sértő, trágár, 18+ vagy
-                                önkényuralmi).</li>
+                            <li data-n="4.1">Egy játékos egyszerre csak egy királyság tagja lehet. Másodfiókkal beépülni vagy kémkedni tilos.</li>
+                            <li data-n="4.2">A királyság vezetője felel azért, amit a tagjai szervezetten, a királyság nevében tesznek.</li>
+                            <li data-n="4.3">Tilos a spawn camping: más királyság spawnját vagy core-ját nem lehet úgy ostromolni, hogy ne tudjanak ki- vagy visszajutni.</li>
+                            <li data-n="4.4">Szövetség és hadüzenet csak az in-game rendszerben érvényes. A szóbeli megállapodásokat a királyságok egymás közt rendezik.</li>
+                            <li data-n="4.5">A staff nem avatkozik bele csatákba és kereskedelmi vitákba, kivéve, ha valaki megszegi az általános szabályokat.</li>
+                            <li data-n="4.6">A királyság neve, címere, leírása és épületei nem lehetnek sértők, trágárok, 18+ tartalmúak vagy önkényuralmiak.</li>
+                            <li data-n="4.7">Tilos a királyság-rendszer hibáinak (pl. claim- vagy core-bug) kihasználása. A talált hibát jelentsd a staffnak.</li>
                         </ul>
 
-                        <h4 style="color: var(--acc-momentum);">🔱 Momentum PvP</h4>
+                        <h4 style="color: #ff5757;">🔱 MomentumPvP</h4>
                         <ul class="rules-list">
-                            <li data-n="4.7">A kasztok (kitek) és képességek visszatöltési idejének (cooldown) bármilyen kliensoldali
-                                kihasználása, megkerülése tilos.</li>
-                            <li data-n="4.8">Duel vagy aréna közben a szándékos kilépés az ellenfél elől (combat logging)
-                                ismétlődő esetben időszakos PvP-tiltást von maga után.</li>
-                            <li data-n="4.9">Csapatos módokban a csapatváltás (team switching) csalás céljából tilos.</li>
-                            <li data-n="4.10">A ranglista/rating manipulálása - például barátok közötti szándékos
-                                vesztés (boosting) - tilos.</li>
+                            <li data-n="4.8">Tilos a kitek és képességek cooldownjának bármilyen kliensoldali megkerülése.</li>
+                            <li data-n="4.9">Tilos a momentum és a képességek hibáinak kihasználása. A talált hibát jelentsd a staffnak.</li>
+                            <li data-n="4.10">Tilos a makró, az autoclicker és minden más, harcot segítő program.</li>
+                            <li data-n="4.11">Ha valaki duelben vagy arénában többször szándékosan kilép a harcból (combat log), ideiglenes PvP-tiltást kap.</li>
+                            <li data-n="4.12">Csapatos módban tilos csalás céljából csapatot váltani.</li>
+                            <li data-n="4.13">Tilos a ranglista és a statisztikák manipulálása (boosting, killfarmolás másodfiókkal).</li>
                         </ul>
 
-                        <h4 style="color: var(--acc-elyvientrum);">🪄 Elyvientrum</h4>
+                        <h4 style="color: #f4b740;">🎉 Eventek (mindkét szerveren)</h4>
                         <ul class="rules-list">
-                            <li data-n="4.11">Dungeon- vagy boss-harc közben a szándékos AFK-zás csapatban, amivel a
-                                harc terhét a többiekre hárítod, ismétlődés esetén szankcionált.</li>
-                            <li data-n="4.12">Tilos a mana-rendszer vagy bármely képesség-cooldown hibájának (bugjának)
-                                kihasználása.</li>
-                            <li data-n="4.13">A játékosok közti kereskedelem az Elyvientrum piacterén megengedett, de a
-                                csalás - például fizetés nélküli áru átvétele - tilos.</li>
-                            <li data-n="4.14">A kifejezetten PvP-zónának kijelölt területeken a más játékosoktól
-                                szerzett dungeon-/próba-tárgyak kifosztása szabályos része a játékmenetnek.</li>
+                            <li data-n="4.14">Eventen tilos a bugok kihasználása, a pályáról való kijutás és a szándékos kilépés a kiesés elkerülésére.</li>
+                            <li data-n="4.15">Egy eventen egy játékos csak egy fiókkal vehet részt.</li>
                         </ul>
 
-                        <h4 style="color: var(--acc-foci);">⚽ Football</h4>
+                        <h4 style="color: #4ade80;">🪄 Elyvientrum <span class="rules-soon">Hamarosan</span></h4>
                         <ul class="rules-list">
-                            <li data-n="4.15">Tilos a pálya elhagyása, illetve a labda fizikai motorjának hibáit
-                                kihasználó bármilyen exploit.</li>
-                            <li data-n="4.16">A Gyorsulás-képesség (dash) szándékos, más játékosok akadályozására vagy
-                                a pálya széléről való eltávolítására való visszaélése tilos.</li>
-                            <li data-n="4.17">A mérkőzés szándékos feladása vagy AFK-zás csapatjáték közben tilos.</li>
-                            <li data-n="4.18">A statisztikák (gólok, meccsek, győzelmek) manipulálása, illetve a
-                                barátok közötti szándékos vesztés (boosting) tilos.</li>
+                            <li data-n="4.16">Dungeonben és boss-harcban tilos csapatban AFK-zni, és a harc terhét a többiekre hárítani. Aki rendszeresen csak a zsákmányért áll be, kizárható.</li>
+                            <li data-n="4.17">A csapat zsákmányának elosztásáról előre egyezzetek meg. A közös zsákmány elsikkasztása és a megbeszélt osztozás megszegése tilos.</li>
+                            <li data-n="4.18">Tilos a mana-rendszer, a varázslatok, a képesség-cooldownok és a questek hibáinak kihasználása. A talált hibát jelentsd a staffnak.</li>
+                            <li data-n="4.19">A piactéren a kereskedés szabad, de a csalás (pl. fizetés nélkül átvett áru, megtévesztő ajánlat) tilos.</li>
+                            <li data-n="4.20">A kijelölt PvP-zónákban a másoktól szerzett tárgyak elvétele a játék része. A zónán kívül csalogatni vagy csapdába ejteni valakit tilos.</li>
                         </ul>
 
-                        <h4 style="color: var(--acc-kreativ, #D57BFF);">🏗 Kreatív</h4>
+                        <h4 style="color: #d57bff;">🏗️ Kreatív</h4>
                         <ul class="rules-list">
-                            <li data-n="4.19">Más telkén csak a tulajdonos engedélyével építhetsz - a griefelés és a
-                                kapott jogokkal (add, trust) való visszaélés szabályszegésnek minősül.</li>
-                            <li data-n="4.20">Tilos a szervert terhelő építmény (lag-gép, végtelen redstone, mob- vagy
-                                entitásgyár, TNT-lánc), valamint a telekhatárok és limitek megkerülése, WorldEdittel is.</li>
-                            <li data-n="4.21">Más építményét csak engedéllyel másolhatod, és nem adhatod ki sajátként -
-                                versenyre csak saját, a verseny alatt készült munkával lehet nevezni.</li>
-                            <li data-n="4.22">Saját zenét csak akkor tölthetsz fel, ha a sajátod, jogdíjmentes vagy
-                                megosztásra engedélyezett - ismert sláger, filmzene, illetve fülsértő vagy ijesztő hang tilos,
-                                minden feltöltés a neveddel naplózódik.</li>
-                            <li data-n="4.23">Tilos az értékelések manipulálása - értékeléscsere, lejárató értékelés,
-                                kéregetés vagy másodfiókos értékelés.</li>
-                            <li data-n="4.24">A telek-, warp- és csapatnevekben, táblákon, hologramokon, NPC-ken és
-                                építményekben ugyanazok a tartalmi szabályok érvényesek, mint a chatben (nem lehet sértő,
-                                trágár, 18+ vagy önkényuralmi).</li>
+                            <li data-n="4.21">Más telkén csak a tulajdonos engedélyével építhetsz - a griefelés és a kapott jogokkal (add, trust) való visszaélés szabályszegésnek minősül.</li>
+                            <li data-n="4.22">Tilos a szervert terhelő építmény (lag-gép, végtelen redstone, mob- vagy entitásgyár, TNT-lánc), valamint a telekhatárok és limitek megkerülése, WorldEdittel is.</li>
+                            <li data-n="4.23">Más építményét csak engedéllyel másolhatod, és nem adhatod ki sajátként - versenyre csak saját, a verseny alatt készült munkával lehet nevezni.</li>
+                            <li data-n="4.24">Saját zenét csak akkor tölthetsz fel, ha a sajátod, jogdíjmentes vagy megosztásra engedélyezett - ismert sláger, filmzene, illetve fülsértő vagy ijesztő hang tilos, minden feltöltés a neveddel naplózódik.</li>
+                            <li data-n="4.25">Tilos az értékelések manipulálása - értékeléscsere, lejárató értékelés, kéregetés vagy másodfiókos értékelés.</li>
+                            <li data-n="4.26">A telek-, warp- és csapatnevekben, táblákon, hologramokon, NPC-ken és építményekben ugyanazok a tartalmi szabályok érvényesek, mint a chatben (nem lehet sértő, trágár, 18+ vagy önkényuralmi).</li>
+                            <li data-n="4.27">Tilos a látogatók csapdába ejtése vagy megtévesztése - kijárat nélküli bezárás, PvP- vagy sebzéscsapda, félrevezető warp vagy teleport.</li>
+                            <li data-n="4.28">NPC, hologram vagy tábla nem utánozhat stábtagot vagy hivatalos szerverüzenetet, és nem reklámozhat más szervert.</li>
+                            <li data-n="4.29">Emote-okkal, roleplay szerepekkel, háziállatokkal és üzenetekkel (pl. /me, /shout) nem zaklathatsz másokat - ha valaki kéri, hagyd abba.</li>
+                            <li data-n="4.30">Telket, építményt, jogot vagy szerveren belüli dolgot nem árulhatsz valódi pénzért vagy más szerverek tárgyaiért.</li>
+                            <li data-n="4.31">A hibák (bugok) kihasználása tilos - ha találsz egyet, jelentsd a stábnak.</li>
+                            <li data-n="4.32">A stáb döntéseit tiszteletben kell tartani - a szabályok nem ismerete nem mentesít a büntetés alól.</li>
                         </ul>
+
+                        <h4 style="color: #e8e8ea;">🐉 BossCraft <span class="rules-soon">Hamarosan</span></h4>
+                        <ul class="rules-list">
+                            <li data-n="4.33">Ha valaki már harcol egy bossal, csak az ő beleegyezésével szállhatsz be. Tilos a más által legyengített boss utolsó ütésének és zsákmányának elcsenése (kill steal).</li>
+                            <li data-n="4.34">Csapatban a zsákmány elosztásáról előre egyezzetek meg. A közös zsákmány elsikkasztása és a megbeszélt osztozás megszegése tilos.</li>
+                            <li data-n="4.35">Tilos a bossokat az arénájukból kicsalni, blokkok közé vagy vízbe szorítani, illetve olyan helyről ütni, ahonnan nem tudnak visszatámadni (a mesterséges intelligencia hibáinak kihasználása).</li>
+                            <li data-n="4.36">Tilos az idéző tárgyak, a spawnerek és a jutalmak hibáinak kihasználása, a tárgyak duplikálása. A talált hibát jelentsd a staffnak.</li>
+                            <li data-n="4.37">Tilos a makróval, autoclickerrel vagy felügyelet nélkül futó programmal végzett farmolás.</li>
+                            <li data-n="4.38">Csapatos boss-harcban tilos AFK-zni vagy csak a zsákmányért beállni (leechelés).</li>
+                            <li data-n="4.39">Tilos más játékosok boss-harcának szándékos megzavarása (pl. a boss elcsalása, útelzárás, a csapat akadályozása).</li>
+                            <li data-n="4.40">Bossokból szerzett tárgyat, felszerelést vagy idézőt nem árulhatsz valódi pénzért vagy más szerverek tárgyaiért.</li>
+                        </ul>
+
+                        <h4 style="color: #3d8bff;">⚽ Football</h4>
+                        <ul class="rules-list">
+                            <li data-n="4.41">Tilos elhagyni a pályát, és tilos bármilyen exploit, ami a labda fizikájának hibáit használja ki.</li>
+                            <li data-n="4.42">Tilos a Gyorsulás-képességgel (dash) visszaélni, például más játékosok akadályozására vagy a pálya széléről való kilökésére.</li>
+                            <li data-n="4.43">Tilos a kapuvédő falat szabályellenesen használni, például a labda vagy a játékosok beszorítására.</li>
+                            <li data-n="4.44">Tilos a labdát szándékosan elzárni vagy megfogni, illetve a játékot szándékosan húzni.</li>
+                            <li data-n="4.45">Tilos a szándékos öngól és a saját csapat szabotálása.</li>
+                            <li data-n="4.46">Tilos meccs közben feladni a mérkőzést, AFK-zni, vagy szándékosan kilépni.</li>
+                            <li data-n="4.47">Tilos a statisztikákat (gólok, meccsek, győzelmek) manipulálni, és tilos a barátok között megbeszélt, szándékos vesztés (boosting).</li>
+                            <li data-n="4.48">Tilos minden olyan kliensmódosítás, ami előnyt ad (pl. reach, autoclicker, hitbox-módosítás).</li>
+                            <li data-n="4.49">Tilos a sportszerűtlen viselkedés: a játékostársak sértegetése, provokálása, gólok utáni gúnyolódás.</li>
+                            <li data-n="4.50">Nézőként (spectator) tilos információt továbbadni bármelyik csapatnak.</li>
+                        </ul>
+
+                        <h4 style="color: #ff6a3b;">🗡️ KitPvP <span class="rules-soon">Hamarosan</span></h4>
+                        <ul class="rules-list">
+                            <li data-n="4.51">Tilos a kitek, képességek és tárgyak cooldownjának bármilyen kliensoldali megkerülése.</li>
+                            <li data-n="4.52">Tilos a makró, az autoclicker és minden más, harcot segítő program vagy kliensmódosítás (pl. reach, killaura, velocity).</li>
+                            <li data-n="4.53">Harc közben tilos kilépni, parancsokkal elmenekülni vagy a spawn védett zónájába futni (combat log). Ismétlődő esetben ideiglenes PvP-tiltás jár érte.</li>
+                            <li data-n="4.54">Tilos a spawn camping: a spawnról vagy a kitválasztás után kilépő játékosok folyamatos levadászása, illetve a védett zóna határáról való támadás.</li>
+                            <li data-n="4.55">Tilos az ölések, killstreakek, a KOTH-pontok és a ranglista manipulálása: másodfiókos vagy megbeszélt ölés, egymás lefarmolása, szándékos halál (boosting).</li>
+                            <li data-n="4.56">A guildek szövetkezhetnek, de a másodfiókos guild-tagság, valamint a guild közös tárgyainak és pénzének elsikkasztása tilos.</li>
+                            <li data-n="4.57">Kereskedésnél, aukción és CoinFlipben tilos a csalás: megbeszélt csere nem teljesítése, megtévesztő ajánlat. Tárgyat, pénzt vagy kulcsot nem adhatsz valódi pénzért.</li>
+                            <li data-n="4.58">Az AFK-jutalmat csak a kijelölt AFK-zónában szabad gyűjteni. Az AFK-kirúgás makróval vagy szerkezettel való kijátszása tilos.</li>
+                            <li data-n="4.59">KOTH-on, envoyon és a bányákban tilos a pálya hibáinak kihasználása (falon át, a térképről kijutva, blokkba bújva).</li>
+                            <li data-n="4.60">Tilos a kitek, ládák, kulcsok és a bolt hibáinak (bugok) kihasználása, a tárgyak duplikálása. Ha találsz egyet, jelentsd a stábnak.</li>
+                        </ul>
+
+                        <h4 style="color: #3d8dff;">⚔️ Duel</h4>
+                        <ul class="rules-list">
+                            <li data-n="4.61">Tilos meccs közben feladni, AFK-zni vagy szándékosan kilépni, hogy elkerüld a vereséget.</li>
+                            <li data-n="4.62">Tilos a ranglista és a statisztikák manipulálása: megbeszélt meccsek, győzelemcsere (win trading), másodfiókos játék, szándékos vesztés (boosting).</li>
+                            <li data-n="4.63">Tilos egymás lefarmolása: ugyanazzal a játékossal megbeszélt, ismételt meccsek a pontok, a tier-rang vagy a győzelmek gyűjtésére, és a szándékosan gyenge felszereléssel vagy harc nélkül átadott meccs.</li>
+                            <li data-n="4.64">A saját kitek nem tartalmazhatnak olyan tárgyat vagy beállítást, ami a játék hibáját használja ki. A kitek nevében és leírásában ugyanazok a tartalmi szabályok érvényesek, mint a chatben.</li>
+                            <li data-n="4.65">Tilos minden olyan kliensmódosítás, ami előnyt ad (pl. reach, autoclicker, killaura, velocity, hitbox-módosítás), a régi és az új PvP-ben egyaránt.</li>
+                            <li data-n="4.66">Tilos a makrók és a kattintást segítő eszközök használata. A kattintási sebességnek a saját kezedből kell jönnie.</li>
+                            <li data-n="4.67">Partyban és barátok között is ugyanazok a szabályok érvényesek, a privát meccsek sem használhatók statisztika-csalásra.</li>
+                            <li data-n="4.68">A minijátékokban tilos a pálya és a játékszabályok hibáinak kihasználása, illetve a többi játékos szándékos akadályozása.</li>
+                            <li data-n="4.69">Tilos a játékosok zaklatása párbajkihívásokkal. Ha valaki nem akar játszani veled, fogadd el.</li>
+                            <li data-n="4.70">Tilos a sportszerűtlen viselkedés: az ellenfél sértegetése, provokálása, gúnyolódás egy győzelem után.</li>
+                        </ul>
+
+                        <h4 style="color: #ffc93c;">🐝 BeeWars</h4>
+                        <ul class="rules-list">
+                            <li data-n="4.71">Szóló módban tilos más játékossal szövetkezni, csapatos módban pedig más csapatokkal összefogni (teaming, cross-teaming).</li>
+                            <li data-n="4.72">Tilos a saját csapat szabotálása: a társak védelmének lebontása, a csapatláda kiürítése, a csapattársak szándékos akadályozása.</li>
+                            <li data-n="4.73">Tilos meccs közben AFK-zni, feladni vagy szándékosan kilépni. A kilépés ranked pontlevonással is jár.</li>
+                            <li data-n="4.74">Tilos a ranked pontok (RP) és a statisztikák manipulálása: másodfiókos pontgyűjtés, megbeszélt meccs, szándékos vesztés (boosting).</li>
+                            <li data-n="4.75">Tilos a méhpacit, a méhrajt vagy más különleges tárgyat a pálya hibáinak kihasználására használni, például a pálya határán túlra jutásra vagy a méhkas védelmének megkerülésére.</li>
+                            <li data-n="4.76">Tilos a pálya, a generátorok vagy a bolt hibáinak (bugok) kihasználása. Ha találsz egyet, jelentsd a stábnak.</li>
+                            <li data-n="4.77">Tilos minden olyan kliensmódosítás, ami előnyt ad (pl. reach, autoclicker, killaura, hitbox-módosítás, schematica-alapú építés).</li>
+                            <li data-n="4.78">Nézőként és kiesés után tilos információt továbbadni bármelyik csapatnak.</li>
+                            <li data-n="4.79">Tilos a sportszerűtlen viselkedés: a játékostársak sértegetése, provokálása, gúnyolódás egy ölés vagy méhkas lerombolása után.</li>
+                        </ul>
+                        <p class="rules-table-note" style="margin-top:18px">Ezek még mindig csak a rövidített szabályok, a hosszabb verziók később jönnek.</p>
                     </div>
 
                     <div class="legal-panel" data-legal-panel="buntetesek">
@@ -710,7 +759,7 @@
         </div>
     </footer>
 
-    <script src="../pixel-icons.js?v=20261106"></script>
+    <script src="../pixel-icons.js?v=20261219a"></script>
     <script src="../world.js?v=20261106"></script>
     <script src="../shell.js?v=20261106b"></script>
     <script src="../legal-tabs.js?v=20261106"></script>

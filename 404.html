@@ -1,60 +1,71 @@
 <!DOCTYPE html>
 <html lang="hu">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.solaryn.hu:25572; connect-src 'self' https://api.solaryn.hu:25572; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>A keresett oldal nem található - Solaryn Network</title>
-    <meta name="description" content="A keresett oldal nem található a Solaryn Network weboldalán.">
-    <meta name="robots" content="noindex, follow">
-    <meta name="theme-color" content="#0e0e13">
-    <meta name="color-scheme" content="dark light">
-    <link rel="icon" type="image/png" href="/assets/solaryn-icon.png?v=20261122">
-    <link rel="apple-touch-icon" href="/assets/solaryn-icon.png?v=20261122">
-    <link rel="stylesheet" href="/block.css?v=20261106b">
-    <link rel="stylesheet" href="/docs.css?v=20261219a">
-    <link rel="stylesheet" href="/fusion.css?v=20261219a">
-    <script src="/theme.js?v=20261106"></script>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.solaryn.hu:25572; connect-src 'self' https://api.solaryn.hu:25572; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>A keresett oldal nem található - Solaryn Network</title>
+<meta name="description" content="A keresett oldal nem található a Solaryn Network weboldalán.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0e0e13">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" href="/assets/solaryn-icon-96.png">
+<link rel="apple-touch-icon" href="/assets/solaryn-icon.png">
+<meta name="solar-version" content="01bfceda4b">
+<link rel="preconnect" href="https://api.solaryn.hu:25572" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/rubik-latin-wght-normal.woff2" crossorigin>
+<script src="/theme.js?v=01bfceda4b"></script>
+<script src="/look.js?v=01bfceda4b"></script>
+<link rel="stylesheet" href="/styles.css?v=01bfceda4b">
 </head>
-
-<body class="page-sub page-404" data-page="404" data-view="players" data-root="/">
-    <div class="world" aria-hidden="true">
-        <canvas id="worldSky"></canvas>
-        <div class="world-under">
-            <div class="stratum s-a"></div>
-            <div class="stratum s-b"></div>
-            <div class="stratum s-c"></div>
-            <div class="shaft"><div class="shaft-top"></div></div>
-            <div class="stratum s-bed"></div>
-        </div>
-    </div>
-
-    <header class="topbar">
-        <a href="/" class="topbar-brand">
-            <img src="/assets/solaryn-icon.png?v=20261122" alt="" width="32" height="32">
-            <span>Solaryn</span>
-        </a>
-        <div class="topbar-spacer"></div>
-        <button type="button" class="chip" id="themeBtn" aria-label="Világválasztó"><span class="chip-ico"></span><span class="chip-label">Világok</span></button>
-    </header>
-
-    <main class="err">
-        <div class="err-code" aria-hidden="true">404</div>
-        <h1 class="err-title">Ez az oldal eltűnt a térképről</h1>
-        <p class="err-text">A keresett cím nem létezik, vagy időközben megváltozott. Valószínűleg a főoldalról már egy kattintással megtalálod, amit keresel.</p>
-        <div class="err-actions">
-            <a class="btn btn-gold btn-big" href="/"><span data-ico="home"></span>Vissza a főoldalra</a>
-            <a class="chip" href="/#gyik" style="height:64px;padding:0 18px">Gyakori kérdések</a>
-        </div>
-        <p class="err-path">Kért cím: <span id="errPath"></span></p>
-    </main>
-
-    <script src="/pixel-icons.js?v=20261219a"></script>
-    <script src="/world.js?v=20261106"></script>
-    <script src="/shell.js?v=20261106b"></script>
-    <script src="/404.js?v=20261106"></script>
+<body data-page="404" data-root="/">
+<a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+<header class="bar">
+<a href="/" class="bar-brand" aria-label="Solaryn kezdőlap"><img src="/assets/solaryn-icon-96.png" alt="" width="34" height="34"><span>Solaryn</span></a>
+<nav class="bar-nav" aria-label="Főmenü">
+<a href="/#jatekmodok" data-spy="jatekmodok" title="Játékmódok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M20 3v4L10 17l-3-3L17 4z"/><path class="ico-l" d="M20 3v4L10 17l-3-3L17 4zM5 12l7 7M8 16l-5 5"/></svg><span>Játékmódok</span></a>
+<a href="/#kliens" data-spy="kliens" title="Kliens"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M12 3v12M7 10.5l5 5 5-5M4 20h16"/></svg><span>Kliens</span></a>
+<a href="/#ujdonsagok" data-spy="ujdonsagok" title="Újdonságok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Újdonságok</span></a>
+<a href="/#csapat" data-spy="csapat" title="Csapat"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 4h7v7H5z"/><path class="ico-l" d="M5 4h7v7H5zM2 20v-5h13v5M16 5h3v5h-3M18 14h4v5"/></svg><span>Csapat</span></a>
+<a href="/#gyik" data-spy="gyik" title="GYIK"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 3h14v14H5z"/><path class="ico-l" d="M5 20V3h14v18H7a2 2 0 0 1 0-4h12M9 7h6M9 10.5h4"/></svg><span>GYIK</span></a>
+<a href="/solarnet/" title="SolarNet"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 3h6v5H9z"/><path class="ico-l" d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><span>SolarNet</span></a>
+<a href="/szabalyzat/" title="Szabályzat"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 4h11v6H5z"/><path class="ico-l" d="M5 4h11v6H5zM16 5.5h3v3h-3M10.5 10v10"/></svg><span>Szabályzat</span></a>
+</nav>
+<div class="bar-tools">
+<button type="button" class="icon-btn" id="siteSearch" aria-label="Keresés" title="Keresés (Ctrl+K)"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 5h11v11H5z"/><path class="ico-l" d="M7 4h7l3 3v7l-3 3H7l-3-3V7zM16 16l5 5"/></svg></button>
+<button type="button" class="icon-btn" id="siteStudio" aria-label="Testreszabás" title="Testreszabás"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 4h7v7H4z"/><path class="ico-l" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13v7M13 16.5h7"/></svg></button>
+<div class="topbar-theme"><button type="button" class="icon-btn" id="siteThemeBtn" aria-label="Téma" title="Téma" aria-expanded="false"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M8 8h8v8H8z"/><path class="ico-l" d="M8 8h8v8H8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg></button><div class="topbar-theme-dropdown" id="siteThemes" hidden></div></div>
+<a href="https://center.solaryn.hu" class="btn-glow bar-center">SolarCenter</a>
+<button type="button" class="icon-btn" id="barMenu" aria-label="Menü" aria-expanded="false"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div>
+</header>
+<main class="site" id="tartalom">
+<section class="hero">
+<div class="scene" id="heroScene" aria-hidden="true"></div>
+<div class="wrap"><div class="hero-text err"><h1>Ez az oldal nem létezik</h1><p class="hero-lead">Lehet, hogy megváltozott a címe. A kezdőlapról és a keresőből is odatalálsz.</p>
+<div class="hero-actions"><a class="btn-glow" href="/">Kezdőlap</a><a class="btn-outline" href="/#gyik">Gyakori kérdések</a></div>
+<p class="err-path">Kért cím: <span id="errPath"></span></p></div></div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a href="/" class="foot-brand"><img src="/assets/solaryn-icon-96.png" alt="" width="30" height="30">Solaryn Network</a>
+<p>Magyar Minecraft-hálózat saját játékmódokkal és saját klienssel.</p>
+<div class="foot-social"><a class="icon-btn" href="https://dc.solaryn.hu" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M19.5 5.4A17 17 0 0 0 15.3 4l-.5 1.1a15 15 0 0 0-5.6 0L8.7 4a17 17 0 0 0-4.2 1.4C1.8 9.4 1.1 13.3 1.5 17.1A17 17 0 0 0 6.7 19.7l1.1-1.8-1.7-.8.4-.3c3.3 1.5 7.7 1.5 11 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.5-.7-8.3-3-11.7zM8.4 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2zm7.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2z"/></svg></a><a class="icon-btn" href="https://www.youtube.com/@SolarynNetwork" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M4 5h16l2 2v10l-2 2H4l-2-2V7zm6 3.5v7l6-3.5z"/></svg></a><a class="icon-btn" href="https://www.instagram.com/solarynnetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M7 3h10l4 4v10l-4 4H7l-4-4V7zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17 7h.01"/></svg></a><a class="icon-btn" href="https://www.tiktok.com/@solaryn.network" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M14 3v12.5a4 4 0 1 1-4-4M14 3c.5 3 2.5 5 5.5 5"/></svg></a></div>
+</div>
+<div class="foot-col"><h3>Oldalak</h3><a href="/#jatekmodok">Játékmódok</a><a href="/#csapat">Tulajdonosok</a><a href="/#gyik">GYIK</a><a href="/solarnet/">SolarNet partnerprogram</a></div>
+<div class="foot-col"><h3>Fiók és bolt</h3><a href="https://center.solaryn.hu">SolarCenter</a><a href="/szabalyzat/">Játékszabályzat</a><button type="button" data-open="studio">Testreszabás</button><button type="button" data-open="quests">Felfedezések</button></div>
+<div class="foot-col"><h3>Jogi</h3><a href="/jogi/#impresszum">Impresszum</a><a href="/jogi/#aszf">ÁSZF</a><a href="/jogi/#adatkezeles">Adatvédelem</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 Solaryn Network. Minden jog fenntartva.</span><span lang="en">Disclaimer: Solaryn is not in any way affiliated with or supported by Minecraft, Mojang AB and/or Microsoft.</span></div>
+</div>
+</footer>
+<script src="/icons.js?v=01bfceda4b" defer></script>
+<script src="/scene.js?v=01bfceda4b" defer></script>
+<script src="/site.js?v=01bfceda4b" defer></script>
 </body>
-
 </html>

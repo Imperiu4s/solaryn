@@ -1,48 +1,36 @@
 <!DOCTYPE html>
 <html lang="hu">
-
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.solaryn.hu:25572; connect-src 'self' https://api.solaryn.hu:25572; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-
-    <title>Solaryn Network - magyar Minecraft-hálózat</title>
-    <meta name="description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
-    <meta name="author" content="Solaryn Network">
-    <meta name="theme-color" content="#0e0e13">
-    <meta name="color-scheme" content="dark light">
-    <meta name="robots" content="index, follow, max-image-preview:large">
-    <link rel="canonical" href="https://solaryn.hu/">
-
-    <link rel="icon" type="image/png" href="assets/solaryn-icon.png?v=20261122">
-    <link rel="apple-touch-icon" href="assets/solaryn-icon.png?v=20261122">
-    <link rel="manifest" href="site.webmanifest">
-
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Solaryn Network">
-    <meta property="og:locale" content="hu_HU">
-    <meta property="og:url" content="https://solaryn.hu/">
-    <meta property="og:title" content="Solaryn Network - magyar Minecraft-hálózat">
-    <meta property="og:description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
-    <meta property="og:image" content="https://solaryn.hu/assets/og.png?v=20261122">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="A Solaryn Network logója - Öt világ. Egy hálózat.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Solaryn Network - magyar Minecraft-hálózat">
-    <meta name="twitter:description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
-    <meta name="twitter:image" content="https://solaryn.hu/assets/og.png?v=20261122">
-
-    <link rel="preload" as="font" href="assets/fonts/solaryn-block.woff" type="font/woff" crossorigin>
-    <link rel="preload" as="font" href="assets/fonts/poppins-400-latin.woff2" type="font/woff2" crossorigin>
-    <link rel="preconnect" href="https://api.solaryn.hu:25572">
-    <link rel="stylesheet" href="block.css?v=20261219a">
-    <link rel="stylesheet" href="home.css?v=20261219b">
-    <link rel="stylesheet" href="fusion.css?v=20261219a">
-    <script src="theme.js?v=20261106"></script>
-
-    <script type="application/ld+json">
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://api.solaryn.hu:25572; connect-src 'self' https://api.solaryn.hu:25572; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Solaryn Network - magyar Minecraft-hálózat</title>
+<meta name="description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
+<meta name="author" content="Solaryn Network">
+<meta name="theme-color" content="#0e0e13">
+<meta name="color-scheme" content="dark light">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://solaryn.hu/">
+<link rel="icon" type="image/png" href="assets/solaryn-icon-96.png">
+<link rel="apple-touch-icon" href="assets/solaryn-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solaryn Network">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:url" content="https://solaryn.hu/">
+<meta property="og:title" content="Solaryn Network - magyar Minecraft-hálózat">
+<meta property="og:description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
+<meta property="og:image" content="https://solaryn.hu/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Solaryn Network logója - Öt világ. Egy hálózat.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Solaryn Network - magyar Minecraft-hálózat">
+<meta name="twitter:description" content="Magyar Minecraft-hálózat kilenc játékmóddal, saját klienssel és saját anticheattel. Ingyenesen játszható, csak a launcher kell hozzá.">
+<meta name="twitter:image" content="https://solaryn.hu/assets/og.png">
+<link rel="preconnect" href="https://api.solaryn.hu:25572">
+<script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
@@ -53,7 +41,7 @@
         "@type": "Organization",
         "name": "Solaryn Network",
         "url": "https://solaryn.hu/",
-        "logo": "https://solaryn.hu/assets/solaryn-icon.png?v=20261122",
+        "logo": "https://solaryn.hu/assets/solaryn-icon.png",
         "sameAs": [
           "https://dc.solaryn.hu",
           "https://www.youtube.com/@SolarynNetwork",
@@ -63,415 +51,325 @@
       }
     }
     </script>
+<meta name="solar-version" content="01bfceda4b">
+<link rel="preconnect" href="https://api.solaryn.hu:25572" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/rubik-latin-wght-normal.woff2" crossorigin>
+<script src="theme.js?v=01bfceda4b"></script>
+<script src="look.js?v=01bfceda4b"></script>
+<link rel="stylesheet" href="styles.css?v=01bfceda4b">
 </head>
-
-<body class="page-home" data-page="home" data-view="home" data-root="">
-    <a class="skip-link" href="#rolunk">Ugrás a tartalomra</a>
-
-    <div class="world" aria-hidden="true">
-        <canvas id="worldSky"></canvas>
-        <div class="world-under">
-            <div class="stratum s-a"></div>
-            <div class="stratum s-b"></div>
-            <div class="stratum s-c"></div>
-            <div class="shaft"><div class="shaft-top"></div></div>
-            <div class="stratum s-bed"></div>
-        </div>
-    </div>
-
-    <header class="topbar">
-        <a href="#kezdolap" class="topbar-brand">
-            <img src="assets/solaryn-icon.png?v=20261122" alt="" width="32" height="32">
-            <span>Solaryn</span>
-        </a>
-        <div class="topbar-spacer"></div>
-        <button type="button" class="chip" id="themeBtn" aria-label="Világválasztó"><span class="chip-ico"></span><span class="chip-label">Világok</span></button>
-        <a href="https://center.solaryn.hu" class="chip chip-center"><span data-ico="crown"></span><span class="chip-label">SolarCenter</span></a>
-        <a href="#kliens" class="btn btn-gold topbar-dl"><span data-ico="download"></span>Letöltés</a>
-    </header>
-
-    <main>
-        <section id="kezdolap" class="hero" data-slot="kezdolap" data-label="Kezdőlap">
-            <div class="hero-splash" id="heroSplash" aria-hidden="true"></div>
-            <div class="hero-inner">
-                <h1 class="hero-title"><span class="sr-only">Solaryn Network: </span>Magyar Minecraft-hálózat</h1>
-                <p class="hero-lead">Kilenc játékmód, saját kliens és saját anticheat. Ingyenesen játszható, csak a launcher kell hozzá.</p>
-                <div class="hero-actions">
-                    <a class="btn btn-gold btn-big" data-download href="https://api.solaryn.hu:25572/updates/download-latest" rel="noopener"><span data-ico="download"></span>Kliens letöltése</a>
-                    <button type="button" class="ip" data-ip aria-label="Szerver IP-cím másolása vágólapra">
-                        <span class="ip-label">Szerver IP</span>
-                        <span class="ip-value">play.solaryn.hu</span>
-                        <span class="ip-ico" data-ico="copy"></span>
-                    </button>
-                </div>
-                <p class="hero-meta" data-live="meta">Windows 10/11, 64 bit, kb. 80 MB</p>
-            </div>
-
-            <form class="hero-join" id="joinForm" autocomplete="off">
-                <label for="joinName">Hozd ide a karaktered</label>
-                <div class="join-row">
-                    <input id="joinName" type="text" maxlength="16" placeholder="Játékosneved" spellcheck="false" aria-describedby="joinMsg">
-                    <button type="submit" class="btn">Belépés</button>
-                </div>
-                <div class="join-sug" id="joinSug" role="listbox" hidden></div>
-                <p class="join-msg" id="joinMsg" aria-live="polite">A skined ott áll majd a spawnon.</p>
-            </form>
-        </section>
-
-        <aside class="board" aria-label="Solaryn számokban">
-            <h2 class="board-title">SOLARYN</h2>
-            <dl>
-                <div><dt>Játékmód</dt><dd>9</dd></div>
-                <div><dt>Minecraft-verzió</dt><dd>5</dd></div>
-                <div><dt>Bővítmény</dt><dd>200+</dd></div>
-                <div><dt>BeeWars-aréna</dt><dd>60</dd></div>
-                <div><dt>Belépő</dt><dd>ingyen</dd></div>
-            </dl>
-            <p class="board-ip">play.solaryn.hu</p>
-        </aside>
-
-        <section id="rolunk" class="sec" data-slot="kezdolap" data-label="Rólunk">
-            <div class="wrap">
-                <div class="about">
-                    <div>
-                        <h2 class="sec-title">Mi az a Solaryn?</h2>
-                        <p class="sec-lead">Magyar Minecraft-hálózat, amit hárman viszünk. A kliens, az anticheat és a pluginok jó része a saját munkánk, úgyhogy ha valami nem jó, ki tudjuk javítani.</p>
-                    </div>
-                    <figure class="about-shot">
-                        <picture><source srcset="assets/lobby.webp" type="image/webp"><img src="assets/lobby.jpg" alt="A Solaryn spawnja a szerveren, az égen a Solaryn felirattal" width="1920" height="1080" loading="lazy"></picture>
-                        <figcaption>Ez a spawn a szerveren. Fent, az oldal tetején ennek a pixeles másolatát láttad.</figcaption>
-                    </figure>
-                </div>
-                <div class="feats card">
-                    <article class="feat"><span data-ico="code"></span><div><h3>Saját pluginok</h3><p>A szervereken rengeteg saját fejlesztésű plugin fut, nem csak letöltött megoldások.</p></div></article>
-                    <article class="feat"><span data-ico="shield"></span><div><h3>Saját anticheat és kliens</h3><p>Csak a hivatalos klienssel lehet belépni, benne van az anticheat és az integritásvédelem. Így mindenki ugyanolyan feltételekkel játszik.</p></div></article>
-                    <article class="feat"><span data-ico="coin"></span><div><h3>Nem Pay2Win</h3><p>A SolarCenterben vásárolható tartalom kényelmi vagy kozmetikai. Minden komoly előny elérhető fizetés nélkül, játékkal is.</p></div></article>
-                    <article class="feat"><span data-ico="people"></span><div><h3>Elérhető staff</h3><p>Ha kérdésed van vagy bajba kerültél, a staffot Discordon és a játékban is eléred.</p></div></article>
-                    <article class="feat"><span data-ico="refresh"></span><div><h3>Sűrű frissítések</h3><p>A kliens és a szerverek sokat változnak. Hogy mi jött mostanában, lejjebb, az Újdonságoknál látod.</p></div></article>
-                    <a href="https://center.solaryn.hu" class="feat"><span data-ico="market"></span><div><h3>SolarCenter</h3><p>Fiók, rang, PrémiumPont, skin és vásárlás, ugyanazzal a fiókkal, mint a launcherben.</p></div></a>
-                </div>
-            </div>
-        </section>
-
-        <section id="jatekmodok" class="sec sec-modes" data-slot="jatekmodok" data-label="Játékmódok">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2 class="sec-title">Játékmódok</h2>
-                    <p class="sec-lead">Mind ugyanazzal a fiókkal és klienssel megy, a lobbyból váltasz közöttük.</p>
-                </div>
-            </div>
-
-            <div class="modes" id="modes">
-                <div class="modes-stage">
-                    <article class="mode active" id="mode-kingdoms" role="tabpanel" aria-labelledby="tab-kingdoms" style="--c:#ffd23f">
-                        <picture class="mode-shot"><source srcset="assets/kingdoms.webp" type="image/webp"><img src="assets/kingdoms.jpg" alt="A Kingdoms spawnja" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="crown">Túlélő, közösségi</p>
-                            <h3 class="mode-name">Kingdoms</h3>
-                            <p>Túlélő játékmód királyságokkal. Alapítasz egyet vagy beállsz valakiéhez, kiosztjátok a rangokat (vezér, al-vezér, tag), és nulláról építkeztek.</p>
-                            <p>A piacon kereskedhettek a többiekkel, szövetséget köthettek, a csatákból pedig a királyságotok presztízse és ranglista-helyezése nő. Van nexus-fejlesztés, területfoglalás, KOTH és boss event, a jutalmak öt fajta ládában jönnek.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-momentum" role="tabpanel" aria-labelledby="tab-momentum" style="--c:#ff5757">
-                        <picture class="mode-shot"><source srcset="assets/momentum.webp" type="image/webp"><img src="assets/momentum.jpg" alt="A MomentumPvP spawnja" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="bolt">PvP, mozgás-alapú</p>
-                            <h3 class="mode-name">MomentumPvP</h3>
-                            <p>PvP, ahol a mozgás legalább annyit számít, mint a kard. Választasz egy kasztot (kitet), mindegyiknek saját aktív és passzív képessége van.</p>
-                            <p>Aktívból van Sebességlöket, Láthatatlanság, Erőlöket, Védelmi löket, Égbetörés, Üstökös-zuhanás és Lökéshullám. Passzívból többek között Falfutás, Ugrásnövelés, Elnyelő pajzs és Kombó-roham. Minden kit máshogy játszik.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-elyvientrum" role="tabpanel" aria-labelledby="tab-elyvientrum" style="--c:#4ade80">
-                        <picture class="mode-shot"><source srcset="assets/elyvientrum.webp" type="image/webp"><img src="assets/elyvientrum.jpg" alt="Az Elyvientrum spawnja" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="wand">RPG, dungeonök<span class="mode-soon">Hamarosan</span></p>
-                            <h3 class="mode-name">Elyvientrum</h3>
-                            <p>RPG a hálózaton belül: egyedi dungeonök, questek és kasztok, amiket egyre erősebb varázslatokkal fejlesztesz.</p>
-                            <p>Minden varázslat és képesség manából megy, szóval érdemes beosztani. A dungeonök végén bossok várnak, egyedül vagy csapatban is nekik mehetsz, és ha inkább játékosokkal harcolnál, PvP is van.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-kreativ" role="tabpanel" aria-labelledby="tab-kreativ" style="--c:#d57bff">
-                        <picture class="mode-shot"><source srcset="assets/kreativ.webp" type="image/webp"><img src="assets/kreativ.jpg" alt="Egy Kreatív telek" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="pick">Építés, saját telek</p>
-                            <h3 class="mode-name">Kreatív</h3>
-                            <p>Építs bármit, korlátok nélkül. Kapsz egy saját telket, ahol végtelen blokkal, kreatív módban valósíthatod meg az ötleteidet. Hívhatsz építőtársakat, összeköthetsz több telket, és flagekkel állíthatod be, mit csinálhatnak nálad a látogatók.</p>
-                            <p>Az építésen túl is van mit csinálni. A telkedre NPC-ket, hologramokat, háziállatokat és zenét tehetsz, emote-okkal, kiegészítőkkel és roleplay szerepekkel pedig életre keltheted a világodat. Az építőversenyeken megmutathatod, mit tudsz, a legszebb telkek pedig értékeléseket és jutalmakat kapnak.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-bosscraft" role="tabpanel" aria-labelledby="tab-bosscraft" style="--c:#2dd4bf">
-                        <picture class="mode-shot"><source srcset="assets/bosscraft.webp" type="image/webp"><img src="assets/bosscraft.jpg" alt="A BossCraft első szintje, a Goblin Király arénája" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="skull">Bossharcok, zsákmány<span class="mode-soon">Hamarosan</span></p>
-                            <h3 class="mode-name">BossCraft</h3>
-                            <p>Győzd le a hatalmas bossokat, gyűjts értékes zsákmányt és fejlődj velük együtt! Egyedül vagy csapatban is nekik mehetsz, és minden legyőzött boss után erősebb felszereléssel vághatsz neki a következőnek.</p>
-                            <p>A játékmód hamarosan nyílik, a pontos indulást a Discordon jelentjük be.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-foci" role="tabpanel" aria-labelledby="tab-foci" style="--c:#3d8bff">
-                        <picture class="mode-shot"><source srcset="assets/foci.webp" type="image/webp"><img src="assets/foci.jpg" alt="A Football pálya" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="ball">Csapatsport, meccsek</p>
-                            <h3 class="mode-name">Football</h3>
-                            <p>Foci Minecraftban: két csapat, egy pálya és egy fizikailag szimulált labda.</p>
-                            <p>Meccsenként kapsz egy Gyorsulás-képességet rövid visszatöltéssel, ezzel érhetsz oda előbb a labdához. A gólok, meccsek és győzelmek bekerülnek a statisztikádba, az eredmények pedig kimennek a Discordra is.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-kitpvp" role="tabpanel" aria-labelledby="tab-kitpvp" style="--c:#ff8c42">
-                        <picture class="mode-shot"><source srcset="assets/kitpvp.webp" type="image/webp"><img src="assets/kitpvp.jpg" alt="A KitPvP spawnja" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="sword">PvP, kitek, KOTH<span class="mode-soon">Hamarosan</span></p>
-                            <h3 class="mode-name">KitPvP</h3>
-                            <p>Válassz kitet, harcolj az arénában, foglald el a KOTH-ot és gyűjtsd a jutalmakat a ládákból! Gyors körök, azonnali harc, és minden ölés számít a ranglistán.</p>
-                            <p>A játékmód hamarosan nyílik, a pontos indulást a Discordon jelentjük be.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-duel" role="tabpanel" aria-labelledby="tab-duel" style="--c:#9fb4d6">
-                        <picture class="mode-shot"><source srcset="assets/duel.webp" type="image/webp"><img src="assets/duel.jpg" alt="A Duel lobbyja" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag" data-ico="shield">PvP párbajok, ranglista</p>
-                            <h3 class="mode-name">Duel</h3>
-                            <p>PvP párbajok, rengeteg kittel: beállsz a sorba, és már indul is a meccs. A felszerelésedet saját kitbe is összerakhatod, és választhatsz a régi (1.8) és az új harcrendszer között.</p>
-                            <p>Partyban a barátaiddal is játszhatsz, és vannak minijátékok, ha valami lazábbra vágysz. A győzelmeidből ranglista készül, így láthatod, hol állsz a többiekhez képest.</p>
-                        </div>
-                    </article>
-                    <article class="mode" id="mode-beewars" role="tabpanel" aria-labelledby="tab-beewars" style="--c:#f2a516">
-                        <picture class="mode-shot"><source srcset="assets/minigames.webp" type="image/webp"><img src="assets/minigames.jpg" alt="A Minigames szerver, ahol a BeeWars fut" width="1400" height="788" loading="lazy"></picture>
-                        <div class="mode-body">
-                            <p class="mode-tag ico-bee" data-ico="bee">Minigames, ranked</p>
-                            <h3 class="mode-name">BeeWars</h3>
-                            <p>BedWars méhes köntösben: az ágy helyett a csapatod méhkasát kell megvédened, a többiekét pedig lerombolnod. A boltban mézzel, méhsejttel, napraforgóval és virágporral fizetsz, szóló, duó, trió és négyes módban.</p>
-                            <p>Van néhány saját trükkje is: méhháton átrepülhetsz a pályán, a hógolyóval dühös méhrajt küldhetsz az ellenfélre, a csapatnak pedig közös ládája is lehet. Minden meccs ranked, a pontjaidból Lárvától Királynőig lépsz feljebb a rangokon.</p>
-                        </div>
-                    </article>
-                    <canvas class="modes-wipe" aria-hidden="true"></canvas>
-                </div>
-                <div class="modes-tabs" role="tablist" aria-label="Játékmódok">
-                    <button type="button" class="mode-tab active" id="tab-kingdoms" role="tab" aria-selected="true" aria-controls="mode-kingdoms" data-mode="kingdoms" style="--c:#ffd23f"><span data-ico="crown"></span><b>Kingdoms</b></button>
-                    <button type="button" class="mode-tab" id="tab-momentum" role="tab" aria-selected="false" aria-controls="mode-momentum" data-mode="momentum" style="--c:#ff5757" tabindex="-1"><span data-ico="bolt"></span><b>MomentumPvP</b></button>
-                    <button type="button" class="mode-tab" id="tab-elyvientrum" role="tab" aria-selected="false" aria-controls="mode-elyvientrum" data-mode="elyvientrum" style="--c:#4ade80" tabindex="-1"><span data-ico="wand"></span><b>Elyvientrum</b><i class="mode-tab-soon">Hamarosan</i></button>
-                    <button type="button" class="mode-tab" id="tab-kreativ" role="tab" aria-selected="false" aria-controls="mode-kreativ" data-mode="kreativ" style="--c:#d57bff" tabindex="-1"><span data-ico="pick"></span><b>Kreatív</b></button>
-                    <button type="button" class="mode-tab" id="tab-bosscraft" role="tab" aria-selected="false" aria-controls="mode-bosscraft" data-mode="bosscraft" style="--c:#2dd4bf" tabindex="-1"><span data-ico="skull"></span><b>BossCraft</b><i class="mode-tab-soon">Hamarosan</i></button>
-                    <button type="button" class="mode-tab" id="tab-foci" role="tab" aria-selected="false" aria-controls="mode-foci" data-mode="foci" style="--c:#3d8bff" tabindex="-1"><span data-ico="ball"></span><b>Football</b></button>
-                    <button type="button" class="mode-tab" id="tab-kitpvp" role="tab" aria-selected="false" aria-controls="mode-kitpvp" data-mode="kitpvp" style="--c:#ff8c42" tabindex="-1"><span data-ico="sword"></span><b>KitPvP</b><i class="mode-tab-soon">Hamarosan</i></button>
-                    <button type="button" class="mode-tab" id="tab-duel" role="tab" aria-selected="false" aria-controls="mode-duel" data-mode="duel" style="--c:#9fb4d6" tabindex="-1"><span data-ico="shield"></span><b>Duel</b></button>
-                    <button type="button" class="mode-tab" id="tab-beewars" role="tab" aria-selected="false" aria-controls="mode-beewars" data-mode="beewars" style="--c:#f2a516" tabindex="-1"><span class="ico-bee" data-ico="bee"></span><b>BeeWars</b></button>
-                </div>
-            </div>
-        </section>
-
-        <section id="kliens" class="sec" data-slot="kliens" data-label="Kliens">
-            <div class="wrap">
-                <div class="client">
-                    <div class="client-copy">
-                        <h2 class="sec-title">Töltsd le a hivatalos klienst</h2>
-                        <p class="sec-lead"><strong>A Solarynra bármilyen Minecrafttal felléphetsz a play.solaryn.hu címen, de a SolarClienttel jobban jársz:</strong> nem kell jelszót beírnod a játékban, a kliensben töltött időért PrémiumPontot kapsz, és megkapod a kozmetikákat, a barátlistát és a beépített optimalizációt.</p>
-                        <div class="client-dl">
-                            <a class="btn btn-gold btn-big" data-download href="https://api.solaryn.hu:25572/updates/download-latest" rel="noopener"><span data-ico="download"></span>Kliens letöltése</a>
-                            <p class="client-note"><b data-live="version">SolarClient</b><br><span data-live="details">Windows 10/11, 64 bit, a telepítő kb. 80 MB, a játékfájlokat az első indításkor tölti le.</span></p>
-                        </div>
-                        <ol class="howto">
-                            <li>Futtasd a telepítőt.</li>
-                            <li>Jelentkezz be a Solaryn-fiókoddal, vagy regisztrálj a launcherben.</li>
-                            <li>Nyomd meg a Játék gombot. A launcher letölt mindent, és rácsatlakoztat a hálózatra.</li>
-                        </ol>
-                    </div>
-                    <figure class="client-shot">
-                        <div class="client-window"><img src="assets/launcher-preview.jpg" alt="A Solaryn Launcher kezdőlapja" width="1180" height="720" loading="lazy"></div>
-                    </figure>
-                </div>
-
-                <div class="sub-head">
-                    <h3 class="sub-title">Öt verzió közül választhatsz</h3>
-                    <p>Mindegyikkel ugyanarra a hálózatra lépsz be, a launcherben bármikor válthatsz.</p>
-                </div>
-                <div class="vers card">
-                    <table>
-                        <thead><tr><th scope="col">Verzió</th><th scope="col">Harc</th><th scope="col">Gépigény</th><th scope="col">Shaderek</th><th scope="col">Extra</th><th scope="col">Neked való, ha...</th></tr></thead>
-                        <tbody>
-                            <tr><th scope="row"><b class="ver-n">26.3</b><span class="ver-b">Fabric · új</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="3"><i></i><i></i><i></i></span> Közepes-erős</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Sodium, Lithium, FerriteCore, Zoom, Freelook, a legújabb blokkok</td><td data-th="Neked való, ha...">a Minecraft legfrissebb kiadásával játszanál</td></tr>
-                            <tr><th scope="row"><b class="ver-n">1.21.5</b><span class="ver-b">Fabric</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="3"><i></i><i></i><i></i></span> Közepes-erős</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Sodium, Lithium, FerriteCore, Zoom, Freelook</td><td data-th="Neked való, ha...">modern élményt szeretnél, stabil és bevált modokkal</td></tr>
-                            <tr><th scope="row"><b class="ver-n">1.19.4</b><span class="ver-b">Fabric</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="2"><i></i><i></i><i></i></span> Közepes</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Motion Blur, Color Saturation, Zoom, Freelook</td><td data-th="Neked való, ha...">modern élményt szeretnél, közepes gépen is</td></tr>
-                            <tr><th scope="row"><b class="ver-n">1.8.9</b><span class="ver-b">Legacy Fabric</span></th><td data-th="Harc">Klasszikus 1.8-as</td><td data-th="Gépigény"><span class="meter" data-level="1"><i></i><i></i><i></i></span> Alacsony</td><td data-th="Shaderek">Nincs</td><td data-th="Extra">Zoom, Phosphor-Legacy fényoptimalizálás</td><td data-th="Neked való, ha...">a régi PvP-t szereted, vagy gyengébb a géped</td></tr>
-                            <tr><th scope="row"><b class="ver-n">1.12.2</b><span class="ver-b">Legacy Fabric</span></th><td data-th="Harc">Töltődő ütés, pajzzsal</td><td data-th="Gépigény"><span class="meter" data-level="1"><i></i><i></i><i></i></span> Alacsony</td><td data-th="Shaderek">Nincs</td><td data-th="Extra">Phosphor-Legacy, FPS Plus, Ksyxis, Zoom</td><td data-th="Neked való, ha...">a retro hangulat kell, de több tartalommal</td></tr>
-                        </tbody>
-                    </table>
-                </div>
-
-                <div class="sub-head">
-                    <h3 class="sub-title">Mi van a kliensben?</h3>
-                </div>
-                <div class="inv" id="inv">
-                    <ul class="inv-grid">
-                        <li><button type="button" class="inv-slot" data-ico="music" aria-label="Zene modul"></button><div class="inv-text"><h4>Zene modul</h4><p>Az épp szóló dal borítóval, idősávval és sorról sorra szinkronizált dalszöveggel. Megy Spotifyjal, YouTube-bal, Apple Musickal és böngészőből is. A dalszöveg elytrázás közben akár előtted is lebeghet a világban.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="heart" aria-label="Szívek és sebzésszámok"></button><div class="inv-text"><h4>Szívek és sebzésszámok</h4><p>Az élet a fejek fölött szívekként vagy számmal. Ütéskor lebegő szám mutatja, mennyit sebeztél, saját színekkel, kritikus ütésnél és ölésnél kiemelve.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="target" aria-label="Saját célkereszt"></button><div class="inv-text"><h4>Saját célkereszt</h4><p>Rajzold meg egy 17×17-es rácson. Van radír, tükrözés, minták és előnézet.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="send" aria-label="Gyorsüzenetek"></button><div class="inv-text"><h4>Gyorsüzenetek</h4><p>Egy gombhoz, akár az egér oldalgombjaihoz kész üzenetet vagy parancsot rendelhetsz.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="mouse" aria-label="Billentyű- és egér-kijelző"></button><div class="inv-text"><h4>Billentyű- és egér-kijelző</h4><p>Mutatja a lenyomott gombokat, és azt is, merre mozgatod az egeret.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="wrench" aria-label="HUD-szerkesztő"></button><div class="inv-text"><h4>HUD-szerkesztő</h4><p>Minden modult oda teszel, ahová akarod, és újraindítás után is ott marad.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="camera" aria-label="Flashback és Replay Mod"></button><div class="inv-text"><h4>Flashback és Replay Mod</h4><p>Rögzítsd a meneteidet, nézd vissza szabad kamerával, és vágj belőlük videót.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="puzzle" aria-label="Bővítmények"></button><div class="inv-text"><h4>Több mint 200 bővítmény</h4><p>Modok, textúracsomagok és shaderek, a launcherből telepítve. Ha kettő nem megy együtt, a launcher szól.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="mic" aria-label="Hangchat és fordító"></button><div class="inv-text"><h4>Hangchat és fordító</h4><p>A Simple Voice Chat és a Translator bővítményként telepíthető.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="chart" aria-label="Statisztikák"></button><div class="inv-text"><h4>Statisztikák</h4><p>Játékidő, sorozatok, napszak- és napi bontás, jelvények a launcherben.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="image" aria-label="Galéria és naplónéző"></button><div class="inv-text"><h4>Galéria és naplónéző</h4><p>A képernyőképeid egy helyen. A naplóban a kényes adatok automatikusan el vannak rejtve.</p></div></li>
-                        <li><button type="button" class="inv-slot" data-ico="wand" aria-label="Beállító varázsló"></button><div class="inv-text"><h4>Beállító varázsló</h4><p>Első indításkor előnézetekkel segít választani: verzió, HUD-modulok, kliensszín, teljesítmény.</p></div></li>
-                    </ul>
-                    <div class="inv-detail card" id="invDetail" aria-live="polite"></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="ujdonsagok" class="sec" data-slot="ujdonsagok" data-label="Újdonságok">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2 class="sec-title">Újdonságok</h2>
-                    <p class="sec-lead">A launcher magától frissít. Ezek jöttek mostanában.</p>
-                </div>
-                <div class="log" id="changelog">
-                    <p class="log-empty">A frissítési napló a launcherben is elérhető.</p>
-                </div>
-                <button type="button" class="btn log-more" id="changelogMore" hidden>Régebbi frissítések</button>
-            </div>
-        </section>
-
-        <section id="solarcenter" class="sec" data-slot="solarcenter" data-label="SolarCenter">
-            <div class="wrap">
-                <div class="center-grid">
-                    <div>
-                        <h2 class="sec-title">SolarCenter</h2>
-                        <p class="sec-lead">Fiók, rang, PrémiumPont, skin és vásárlás, ugyanazzal a fiókkal, mint a launcherben. Amit itt veszel, az kényelmi vagy kozmetikai: játszani és érvényesülni fizetés nélkül is lehet.</p>
-                        <div class="center-cta">
-                            <a href="https://center.solaryn.hu" class="btn btn-gold">SolarCenter megnyitása</a>
-                            <a href="https://center.solaryn.hu/?register=1" class="btn">Regisztráció</a>
-                        </div>
-                    </div>
-                    <div class="center-live" id="bundleSlot" hidden></div>
-                </div>
-                <div class="ranks" id="ranks" hidden></div>
-            </div>
-        </section>
-
-        <section id="csapat" class="sec" data-slot="csapat" data-label="Csapat">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2 class="sec-title">Tulajdonosok</h2>
-                </div>
-                <div class="team">
-                    <article class="member card">
-                        <div class="member-stage"><canvas data-skin="assets/team/kisskorboy.png" width="300" height="400" aria-label="Kisskorboy karaktere, húzással forgatható"></canvas></div>
-                        <h3 class="member-name"><a href="https://kisskorboy.hu" target="_blank" rel="noopener">Kisskorboy</a></h3>
-                        <p class="member-role">Fejlesztés, technikai háttér</p>
-                        <p class="member-bio">Több éve vagyok fejlesztő, és rengeteg projektben vettem már részt. Saját játékom is van, ami az <strong>Overclock</strong> névre hallgat, és saját böngészőm is, ami a <strong>Tracer</strong> nevet viseli. A Solarynon a fejlesztésért és a technikai háttérért felelek, hogy minden gyorsan, stabilan és biztonságosan fusson.</p>
-                        <div class="member-links">
-                            <a href="https://kisskorboy.hu" target="_blank" rel="noopener">kisskorboy.hu</a>
-                            <a href="https://overclockgame.hu" target="_blank" rel="noopener">overclockgame.hu</a>
-                            <a href="https://tracerweb.hu" target="_blank" rel="noopener">tracerweb.hu</a>
-                        </div>
-                    </article>
-                    <article class="member card">
-                        <div class="member-stage"><canvas data-skin="assets/team/imperiussss.png" width="300" height="400" aria-label="Imperiussss karaktere, húzással forgatható"></canvas></div>
-                        <h3 class="member-name"><a href="https://imperius.hu" target="_blank" rel="noopener">Imperiussss</a></h3>
-                        <p class="member-role">Tartalomgyártás, közösség</p>
-                        <p class="member-bio">Több éve készítek videókat, a YouTube-csatornámon már <strong>15 ezer feliratkozó</strong> követ, és mellette ugyanennyi ideje fejlesztek is. A Solarynon a fejlesztés mellett a közösségért és a tartalmakért felelek.</p>
-                        <div class="member-links">
-                            <a href="https://imperius.hu" target="_blank" rel="noopener">imperius.hu</a>
-                        </div>
-                    </article>
-                    <article class="member card">
-                        <div class="member-stage"><canvas data-skin="assets/team/distance.png" width="300" height="400" aria-label="Distance karaktere, húzással forgatható"></canvas></div>
-                        <h3 class="member-name">Distance</h3>
-                        <p class="member-role">Pénzügy, jog, gazdaság</p>
-                        <p class="member-bio">Én vezetem a Solaryn pénzügyeit és jogi ügyeit, és én szabályozom a szerver gazdaságát, hogy minden átlátható, szabályos és kiegyensúlyozott maradjon, a játékon belül és azon kívül is.</p>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="gyik" class="sec" data-slot="gyik" data-label="GYIK">
-            <div class="wrap wrap-narrow">
-                <div class="sec-head">
-                    <h2 class="sec-title">Gyakori kérdések</h2>
-                </div>
-                <label class="faq-search">
-                    <span class="sr-only">Keresés a kérdések között</span>
-                    <span data-ico="search"></span>
-                    <input type="search" id="faqSearch" placeholder="Keresés a kérdések között..." autocomplete="off">
-                </label>
-                <div class="faq-list" id="faqList">
-                    <details class="faq-item" name="gyik"><summary>Hogyan tudok csatlakozni a Solarynra?<span data-ico="arrow"></span></summary><p>Kétféleképpen. <strong>SolarClienttel:</strong> töltsd le a launchert, jelentkezz be a Solaryn-fiókoddal, és nyomd meg a Játék gombot, minden mást elintéz. <strong>Bármilyen más Minecrafttal</strong> (eredeti, tört, Lunar stb.): add hozzá a <strong>play.solaryn.hu</strong> szervert, és lépj fel. Ha már van SolarCenter-fiókod, ugyanazzal a névvel lépj fel, és írd be a chatbe a jelszavadat (ha bekapcsoltad, utána a kétlépcsős kódot és a biztonsági kódot is). Ha új vagy, a játékban is regisztrálhatsz: a <strong>/register &lt;jelszó&gt; &lt;jelszó&gt;</strong> paranccsal játékbeli fiókot kapsz, amit később a SolarCenterben ugyanazzal a névvel Solaryn-fiókká véglegesíthetsz.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Csatlakozhatok más klienssel is (pl. FyreMC, Lunar, Badlion, vanilla)?<span data-ico="arrow"></span></summary><p><strong>Igen.</strong> A play.solaryn.hu címen bármilyen, csalásra nem alkalmas Minecraft-klienssel felléphetsz (eredetivel és törttel is). A fiókodat a játékosneved azonosítja: SolarCenter-fiókkal a Center-jelszavadat írod be a chatbe, új névvel pedig a játékban regisztrálhatsz (/register). A szervereken saját anticheat (Eclipse) fut, a csaló kliensek használata ugyanúgy kitiltással jár.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Miért érdemes mégis a SolarClientet használni?<span data-ico="arrow"></span></summary><p>A kliensben nem kell jelszót beírnod a játékban, a SolarClienttel töltött időért és a kliens-jutalmakért PrémiumPontot kapsz (ezeket a launcher Statisztika lapján látod), és csak itt működnek a kozmetikák, a barátlista, a jelvények és a beépített optimalizáció.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Milyen Minecraft verzió és fiók kell?<span data-ico="arrow"></span></summary><p>A SolarClient launcher feltelepíti a megfelelő verziót és a szükséges modokat. Más klienssel 1.8-tól a legújabb verzióig bármelyikkel csatlakozhatsz (a legjobb élményt a legújabb verzió adja). Mindkét esetben egy Solaryn-fiók kell, amit ingyen regisztrálhatsz a SolarCenterben.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Ingyenes a szerver?<span data-ico="arrow"></span></summary><p>Igen, teljesen ingyenes és nem pay2win. A SolarCenterben vehetsz rangot, kozmetikát és PrémiumPontot, de ezek csak kényelmi vagy kozmetikai előnyök. Fizetés nélkül, játékkal is érvényesülhetsz.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Mit csináljak, ha nem tudok csatlakozni?<span data-ico="arrow"></span></summary><p>Nézd meg, hogy a launcher legfrissebb verzióját használod-e, indítsd újra, és ellenőrizd az internetkapcsolatod. Ha így sem megy, keress minket a Discordon.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Hogyan lehetek staff/moderátor?<span data-ico="arrow"></span></summary><p>A tagfelvétel időszakos, a Discordon hirdetjük meg, úgyhogy ott figyeld a bejelentéseket.</p></details>
-                    <details class="faq-item" name="gyik"><summary>Hol tudom nyomon követni a fiókom, rangom és statisztikáim?<span data-ico="arrow"></span></summary><p>A SolarCenterben. Ott van a rangod, a PrémiumPont-egyenleged, a játékidőd, a barátaid és a jelvényeid.</p></details>
-                </div>
-                <p class="faq-none" id="faqNone" hidden>Erre nincs kész válaszunk. Kérdezz minket a <a class="link" href="https://dc.solaryn.hu" target="_blank" rel="noopener">Discordon</a>.</p>
-            </div>
-        </section>
-
-        <section id="kozosseg" class="sec sec-community" data-slot="gyik" data-label="Közösség">
-            <div class="wrap">
-                <div class="sec-head">
-                    <h2 class="sec-title">Hol találsz még minket</h2>
-                    <p class="sec-lead">Eventek, nyereményjátékok és frissítések először ide kerülnek.</p>
-                </div>
-                <div class="socials">
-                    <a href="https://dc.solaryn.hu" class="social social-discord" target="_blank" rel="noopener"><span data-ico="discord"></span><b>Discord</b><small>Közösség, ticketek, hírek</small></a>
-                    <a href="https://www.youtube.com/@SolarynNetwork" class="social social-youtube" target="_blank" rel="noopener"><span data-ico="youtube"></span><b>YouTube</b><small>Videók, trailerek, frissítések</small></a>
-                    <a href="https://www.instagram.com/solarynnetwork/" class="social social-instagram" target="_blank" rel="noopener"><span data-ico="instagram"></span><b>Instagram</b><small>Képek, hírek, eventek</small></a>
-                    <a href="https://www.tiktok.com/@solaryn.network" class="social social-tiktok" target="_blank" rel="noopener"><span data-ico="tiktok"></span><b>TikTok</b><small>Rövid klipek a szerverről</small></a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="foot" data-slot="gyik" data-label="Alapkőzet">
-        <div class="wrap">
-            <div class="foot-grid">
-                <div>
-                    <a href="#kezdolap" class="foot-brand"><img src="assets/solaryn-icon.png?v=20261122" alt="" width="32" height="32">Solaryn Network</a>
-                    <p>Magyar Minecraft-hálózat saját játékmódokkal és saját klienssel.</p>
-                    <div class="foot-social">
-                        <a href="https://dc.solaryn.hu" target="_blank" rel="noopener" aria-label="Discord" data-ico="discord"></a>
-                        <a href="https://www.youtube.com/@SolarynNetwork" target="_blank" rel="noopener" aria-label="YouTube" data-ico="youtube"></a>
-                        <a href="https://www.instagram.com/solarynnetwork/" target="_blank" rel="noopener" aria-label="Instagram" data-ico="instagram"></a>
-                        <a href="https://www.tiktok.com/@solaryn.network" target="_blank" rel="noopener" aria-label="TikTok" data-ico="tiktok"></a>
-                    </div>
-                </div>
-                <div class="foot-col">
-                    <h3>Oldalak</h3>
-                    <a href="#jatekmodok">Játékmódok</a>
-                    <a href="#csapat">Tulajdonosok</a>
-                    <a href="#gyik">GYIK</a>
-                    <a href="solarnet/">SolarNet partnerprogram</a>
-                </div>
-                <div class="foot-col">
-                    <h3>Fiók és bolt</h3>
-                    <a href="https://center.solaryn.hu">SolarCenter</a>
-                    <a href="szabalyzat/">Játékszabályzat</a>
-                </div>
-                <div class="foot-col">
-                    <h3>Jogi</h3>
-                    <a href="jogi/#impresszum">Impresszum</a>
-                    <a href="jogi/#aszf">ÁSZF</a>
-                    <a href="jogi/#adatkezeles">Adatvédelem</a>
-                </div>
-            </div>
-            <div class="foot-bottom">
-                <span>© 2026 Solaryn Network. Minden jog fenntartva.</span>
-                <span>Disclaimer: Solaryn is not in any way affiliated with or supported by Minecraft, Mojang AB and/or Microsoft.</span>
-            </div>
-        </div>
-    </footer>
-
-    <script src="pixel-icons.js?v=20261219a"></script>
-    <script src="world.js?v=20261106"></script>
-    <script src="shell.js?v=20261106b"></script>
-    <script src="skin3d.js?v=20261106" defer></script>
-    <script src="home.js?v=20261219a" defer></script>
-    <script src="fusion.js?v=20261219a" defer></script>
+<body data-page="home" data-root="">
+<a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
+<div class="backdrop" id="backdrop" aria-hidden="true"></div>
+<header class="bar">
+<a href="#kezdolap" class="bar-brand" aria-label="Solaryn kezdőlap"><img src="assets/solaryn-icon-96.png" alt="" width="34" height="34"><span>Solaryn</span></a>
+<nav class="bar-nav" aria-label="Főmenü">
+<a href="#jatekmodok" data-spy="jatekmodok" title="Játékmódok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M20 3v4L10 17l-3-3L17 4z"/><path class="ico-l" d="M20 3v4L10 17l-3-3L17 4zM5 12l7 7M8 16l-5 5"/></svg><span>Játékmódok</span></a>
+<a href="#kliens" data-spy="kliens" title="Kliens"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M12 3v12M7 10.5l5 5 5-5M4 20h16"/></svg><span>Kliens</span></a>
+<a href="#ujdonsagok" data-spy="ujdonsagok" title="Újdonságok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg><span>Újdonságok</span></a>
+<a href="#csapat" data-spy="csapat" title="Csapat"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 4h7v7H5z"/><path class="ico-l" d="M5 4h7v7H5zM2 20v-5h13v5M16 5h3v5h-3M18 14h4v5"/></svg><span>Csapat</span></a>
+<a href="#gyik" data-spy="gyik" title="GYIK"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 3h14v14H5z"/><path class="ico-l" d="M5 20V3h14v18H7a2 2 0 0 1 0-4h12M9 7h6M9 10.5h4"/></svg><span>GYIK</span></a>
+<a href="solarnet/" title="SolarNet"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 3h6v5H9z"/><path class="ico-l" d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><span>SolarNet</span></a>
+<a href="szabalyzat/" title="Szabályzat"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 4h11v6H5z"/><path class="ico-l" d="M5 4h11v6H5zM16 5.5h3v3h-3M10.5 10v10"/></svg><span>Szabályzat</span></a>
+</nav>
+<div class="bar-tools">
+<button type="button" class="icon-btn" id="siteSearch" aria-label="Keresés" title="Keresés (Ctrl+K)"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 5h11v11H5z"/><path class="ico-l" d="M7 4h7l3 3v7l-3 3H7l-3-3V7zM16 16l5 5"/></svg></button>
+<button type="button" class="icon-btn" id="siteStudio" aria-label="Testreszabás" title="Testreszabás"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 4h7v7H4z"/><path class="ico-l" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16.5 13v7M13 16.5h7"/></svg></button>
+<div class="topbar-theme"><button type="button" class="icon-btn" id="siteThemeBtn" aria-label="Téma" title="Téma" aria-expanded="false"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M8 8h8v8H8z"/><path class="ico-l" d="M8 8h8v8H8zM12 2v3M12 19v3M2 12h3M19 12h3M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg></button><div class="topbar-theme-dropdown" id="siteThemes" hidden></div></div>
+<a href="https://center.solaryn.hu" class="btn-glow bar-center">SolarCenter</a>
+<button type="button" class="icon-btn" id="barMenu" aria-label="Menü" aria-expanded="false"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div>
+</header>
+<main class="site" id="tartalom">
+<section id="kezdolap" class="hero">
+<div class="scene" id="heroScene" aria-hidden="true"></div>
+<div class="wrap">
+<div class="hero-text">
+<h1><span class="sr-only">Solaryn Network: </span>Magyar <span class="nb">Minecraft-hálózat</span></h1>
+<p class="hero-lead">Kilenc játékmód, saját kliens és saját anticheat. Ingyenes, és bármilyen Minecrafttal beléphetsz.</p>
+<div class="hero-actions">
+<a class="btn-glow" href="https://api.solaryn.hu:25572/updates/download-latest" rel="noopener noreferrer"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M12 3v12M7 10.5l5 5 5-5M4 20h16"/></svg>Kliens letöltése</a>
+<button type="button" class="btn-outline ip" data-ip aria-label="Szerver IP-cím másolása: play.solaryn.hu"><b>play.solaryn.hu</b><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M8 8h12v12H8z"/><path class="ico-l" d="M8 8h12v12H8zM16 8V4H4v12h4"/></svg></button>
+</div>
+<p class="hero-meta" data-live="meta">Windows 10/11, 64 bit, kb. 80 MB</p>
+<form class="join" id="joinForm" autocomplete="off">
+<label for="joinName">Állítsd ide a karaktered</label>
+<div class="join-row"><input id="joinName" type="text" maxlength="16" placeholder="Játékosneved" spellcheck="false" aria-describedby="joinMsg"><button type="submit" class="btn-outline">Mehet</button></div>
+<div class="join-sug" id="joinSug" hidden></div>
+<p class="join-msg" id="joinMsg" aria-live="polite"></p>
+</form>
+</div>
+</div>
+</section>
+<section id="jatekmodok" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="sec-title">Játékmódok</h2>
+<p class="sec-lead">Mind ugyanazzal a fiókkal megy, a lobbyból váltasz közöttük.</p>
+</div>
+<div class="modes" id="modes">
+<div class="modes-tabs" role="tablist" aria-label="Játékmódok">
+<button type="button" class="mode-tab active" id="tab-kingdoms" role="tab" aria-selected="true" aria-controls="mode-kingdoms" data-mode="kingdoms" style="--c:#ffd23f"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 8l4 4 4-7 4 7 4-4v9H4z"/><path class="ico-l" d="M4 8l4 4 4-7 4 7 4-4v9H4zM4 20h16"/></svg><b>Kingdoms</b></button>
+<button type="button" class="mode-tab" id="tab-momentum" role="tab" aria-selected="false" aria-controls="mode-momentum" data-mode="momentum" style="--c:#ff5757" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M13 2L5 13h6l-1 9 9-12h-6z"/><path class="ico-l" d="M13 2L5 13h6l-1 9 9-12h-6z"/></svg><b>MomentumPvP</b></button>
+<button type="button" class="mode-tab" id="tab-elyvientrum" role="tab" aria-selected="false" aria-controls="mode-elyvientrum" data-mode="elyvientrum" style="--c:#4ade80" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 18l9-9 2 2-9 9z"/><path class="ico-l" d="M4 18l9-9 2 2-9 9zM17 3v4M15 5h4M20 11v3M18.5 12.5h3"/></svg><b>Elyvientrum</b><i class="mode-tab-soon">Hamarosan</i></button>
+<button type="button" class="mode-tab" id="tab-kreativ" role="tab" aria-selected="false" aria-controls="mode-kreativ" data-mode="kreativ" style="--c:#d57bff" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 20l9-9 2 2-9 9z"/><path class="ico-l" d="M6 4c6 0 11 2 14 8-2-1-3-1.5-4-1.5L6 20.5 3.5 18 13.5 8C13 6.5 10 5 6 4z"/></svg><b>Kreatív</b></button>
+<button type="button" class="mode-tab" id="tab-bosscraft" role="tab" aria-selected="false" aria-controls="mode-bosscraft" data-mode="bosscraft" style="--c:#2dd4bf" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M5 4h14v11H5z"/><path class="ico-l" d="M5 4h14v11h-3v5H8v-5H5zM8.5 9h2v2h-2zM13.5 9h2v2h-2zM11 17v3M13 17v3"/></svg><b>BossCraft</b><i class="mode-tab-soon">Hamarosan</i></button>
+<button type="button" class="mode-tab" id="tab-foci" role="tab" aria-selected="false" aria-controls="mode-foci" data-mode="foci" style="--c:#3d8bff" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 9h6v6H9z"/><path class="ico-l" d="M8 3h8l5 5v8l-5 5H8l-5-5V8zM9 9h6v6H9zM9 9L5 5.5M15 9l4-3.5M9 15l-4 3.5M15 15l4 3.5"/></svg><b>Football</b></button>
+<button type="button" class="mode-tab" id="tab-kitpvp" role="tab" aria-selected="false" aria-controls="mode-kitpvp" data-mode="kitpvp" style="--c:#ff8c42" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M20 3v4L10 17l-3-3L17 4z"/><path class="ico-l" d="M20 3v4L10 17l-3-3L17 4zM5 12l7 7M8 16l-5 5"/></svg><b>KitPvP</b><i class="mode-tab-soon">Hamarosan</i></button>
+<button type="button" class="mode-tab" id="tab-duel" role="tab" aria-selected="false" aria-controls="mode-duel" data-mode="duel" style="--c:#9fb4d6" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 5l8-2 8 2v7c0 4.5-3.5 7.5-8 9-4.5-1.5-8-4.5-8-9z"/><path class="ico-l" d="M4 5l8-2 8 2v7c0 4.5-3.5 7.5-8 9-4.5-1.5-8-4.5-8-9zM8.5 12l2.5 2.5 4.5-5"/></svg><b>Duel</b></button>
+<button type="button" class="mode-tab" id="tab-beewars" role="tab" aria-selected="false" aria-controls="mode-beewars" data-mode="beewars" style="--c:#f2a516" tabindex="-1"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M6 9h12v8H6z"/><path class="ico-l" d="M6 9h12v8H6zM10 9v8M14 9v8M8 9L5 4h4l3 5 3-5h4l-3 5M18 13h3"/></svg><b>BeeWars</b></button>
+</div>
+<div class="modes-stage">
+<article class="mode active" id="mode-kingdoms" role="tabpanel" aria-labelledby="tab-kingdoms">
+<picture class="mode-shot"><source srcset="assets/kingdoms.webp" type="image/webp"><img src="assets/kingdoms.jpg" alt="A Kingdoms spawnja" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">Kingdoms</h3>
+<p class="mode-tag">Túlélő, közösségi</p>
+<p>Túlélő játékmód királyságokkal. Alapítasz egyet vagy beállsz valakiéhez, kiosztjátok a rangokat (vezér, al-vezér, tag), és nulláról építkeztek.</p>
+<p>A piacon kereskedhettek a többiekkel, szövetséget köthettek, a csatákból pedig a királyságotok presztízse és ranglista-helyezése nő. Van nexus-fejlesztés, területfoglalás, KOTH és boss event, a jutalmak öt fajta ládában jönnek.</p>
+</div>
+</article>
+<article class="mode" id="mode-momentum" role="tabpanel" aria-labelledby="tab-momentum">
+<picture class="mode-shot"><source srcset="assets/momentum.webp" type="image/webp"><img src="assets/momentum.jpg" alt="A MomentumPvP spawnja" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">MomentumPvP</h3>
+<p class="mode-tag">PvP, mozgás-alapú</p>
+<p>PvP, ahol a mozgás legalább annyit számít, mint a kard. Választasz egy kasztot (kitet), mindegyiknek saját aktív és passzív képessége van.</p>
+<p>Aktívból van Sebességlöket, Láthatatlanság, Erőlöket, Védelmi löket, Égbetörés, Üstökös-zuhanás és Lökéshullám. Passzívból többek között Falfutás, Ugrásnövelés, Elnyelő pajzs és Kombó-roham. Minden kit máshogy játszik.</p>
+</div>
+</article>
+<article class="mode" id="mode-elyvientrum" role="tabpanel" aria-labelledby="tab-elyvientrum">
+<picture class="mode-shot"><source srcset="assets/elyvientrum.webp" type="image/webp"><img src="assets/elyvientrum.jpg" alt="Az Elyvientrum spawnja" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">Elyvientrum</h3>
+<p class="mode-tag">RPG, dungeonök<span class="mode-soon">Hamarosan</span></p>
+<p>RPG a hálózaton belül: egyedi dungeonök, questek és kasztok, amiket egyre erősebb varázslatokkal fejlesztesz.</p>
+<p>Minden varázslat és képesség manából megy, szóval érdemes beosztani. A dungeonök végén bossok várnak, egyedül vagy csapatban is nekik mehetsz, és ha inkább játékosokkal harcolnál, PvP is van.</p>
+</div>
+</article>
+<article class="mode" id="mode-kreativ" role="tabpanel" aria-labelledby="tab-kreativ">
+<picture class="mode-shot"><source srcset="assets/kreativ.webp" type="image/webp"><img src="assets/kreativ.jpg" alt="Egy Kreatív telek" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">Kreatív</h3>
+<p class="mode-tag">Építés, saját telek</p>
+<p>Építs bármit, korlátok nélkül. Kapsz egy saját telket, ahol végtelen blokkal, kreatív módban valósíthatod meg az ötleteidet. Hívhatsz építőtársakat, összeköthetsz több telket, és flagekkel állíthatod be, mit csinálhatnak nálad a látogatók.</p>
+<p>Az építésen túl is van mit csinálni. A telkedre NPC-ket, hologramokat, háziállatokat és zenét tehetsz, emote-okkal, kiegészítőkkel és roleplay szerepekkel pedig életre keltheted a világodat. Az építőversenyeken megmutathatod, mit tudsz, a legszebb telkek pedig értékeléseket és jutalmakat kapnak.</p>
+</div>
+</article>
+<article class="mode" id="mode-bosscraft" role="tabpanel" aria-labelledby="tab-bosscraft">
+<picture class="mode-shot"><source srcset="assets/bosscraft.webp" type="image/webp"><img src="assets/bosscraft.jpg" alt="A BossCraft első szintje, a Goblin Király arénája" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">BossCraft</h3>
+<p class="mode-tag">Bossharcok, zsákmány<span class="mode-soon">Hamarosan</span></p>
+<p>Győzd le a hatalmas bossokat, gyűjts értékes zsákmányt és fejlődj velük együtt! Egyedül vagy csapatban is nekik mehetsz, és minden legyőzött boss után erősebb felszereléssel vághatsz neki a következőnek.</p>
+<p>A játékmód hamarosan nyílik, a pontos indulást a Discordon jelentjük be.</p>
+</div>
+</article>
+<article class="mode" id="mode-foci" role="tabpanel" aria-labelledby="tab-foci">
+<picture class="mode-shot"><source srcset="assets/foci.webp" type="image/webp"><img src="assets/foci.jpg" alt="A Football pálya" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">Football</h3>
+<p class="mode-tag">Csapatsport, meccsek</p>
+<p>Foci Minecraftban: két csapat, egy pálya és egy fizikailag szimulált labda.</p>
+<p>Meccsenként kapsz egy Gyorsulás-képességet rövid visszatöltéssel, ezzel érhetsz oda előbb a labdához. A gólok, meccsek és győzelmek bekerülnek a statisztikádba, az eredmények pedig kimennek a Discordra is.</p>
+</div>
+</article>
+<article class="mode" id="mode-kitpvp" role="tabpanel" aria-labelledby="tab-kitpvp">
+<picture class="mode-shot"><source srcset="assets/kitpvp.webp" type="image/webp"><img src="assets/kitpvp.jpg" alt="A KitPvP spawnja" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">KitPvP</h3>
+<p class="mode-tag">PvP, kitek, KOTH<span class="mode-soon">Hamarosan</span></p>
+<p>Válassz kitet, harcolj az arénában, foglald el a KOTH-ot és gyűjtsd a jutalmakat a ládákból! Gyors körök, azonnali harc, és minden ölés számít a ranglistán.</p>
+<p>A játékmód hamarosan nyílik, a pontos indulást a Discordon jelentjük be.</p>
+</div>
+</article>
+<article class="mode" id="mode-duel" role="tabpanel" aria-labelledby="tab-duel">
+<picture class="mode-shot"><source srcset="assets/duel.webp" type="image/webp"><img src="assets/duel.jpg" alt="A Duel lobbyja" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">Duel</h3>
+<p class="mode-tag">PvP párbajok, ranglista</p>
+<p>PvP párbajok, rengeteg kittel: beállsz a sorba, és már indul is a meccs. A felszerelésedet saját kitbe is összerakhatod, és választhatsz a régi (1.8) és az új harcrendszer között.</p>
+<p>Partyban a barátaiddal is játszhatsz, és vannak minijátékok, ha valami lazábbra vágysz. A győzelmeidből ranglista készül, így láthatod, hol állsz a többiekhez képest.</p>
+</div>
+</article>
+<article class="mode" id="mode-beewars" role="tabpanel" aria-labelledby="tab-beewars">
+<picture class="mode-shot"><source srcset="assets/minigames.webp" type="image/webp"><img src="assets/minigames.jpg" alt="A Minigames szerver, ahol a BeeWars fut" width="1400" height="788" loading="lazy"></picture>
+<div class="mode-body">
+<h3 class="mode-name">BeeWars</h3>
+<p class="mode-tag">Minigames, ranked</p>
+<p>BedWars méhes köntösben: az ágy helyett a csapatod méhkasát kell megvédened, a többiekét pedig lerombolnod. A boltban mézzel, méhsejttel, napraforgóval és virágporral fizetsz, szóló, duó, trió és négyes módban.</p>
+<p>Van néhány saját trükkje is: méhháton átrepülhetsz a pályán, a hógolyóval dühös méhrajt küldhetsz az ellenfélre, a csapatnak pedig közös ládája is lehet. Minden meccs ranked, a pontjaidból Lárvától Királynőig lépsz feljebb a rangokon.</p>
+</div>
+</article>
+<canvas class="modes-wipe" aria-hidden="true"></canvas>
+</div>
+</div>
+</div>
+</section>
+<section id="rolunk" class="sec">
+<div class="wrap">
+<div class="split">
+<div>
+<h2 class="sec-title">Mi az a Solaryn?</h2>
+<p class="sec-lead">Magyar Minecraft-hálózat, amit hárman viszünk. A kliens, az anticheat és a pluginok jó része a saját munkánk, úgyhogy ha valami nem jó, ki tudjuk javítani.</p>
+<dl class="facts"><div><dt>Játékmód</dt><dd>9</dd></div><div><dt>Minecraft-verzió</dt><dd>5</dd></div><div><dt>Bővítmény</dt><dd>200+</dd></div><div><dt>BeeWars-aréna</dt><dd>60</dd></div><div><dt>Belépő</dt><dd>ingyen</dd></div></dl>
+</div>
+<figure class="shot"><picture><source srcset="assets/lobby.webp" type="image/webp"><img src="assets/lobby.jpg" alt="A Solaryn spawnja a szerveren, az égen a Solaryn felirattal" width="1920" height="1080" loading="lazy"></picture></figure>
+</div>
+<div class="points">
+<div><h3>Saját pluginok</h3><p>A szervereken rengeteg saját fejlesztésű plugin fut, nem csak letöltött megoldások.</p></div>
+<div><h3>Saját anticheat és kliens</h3><p>A SolarClientbe be van építve az anticheat és az integritásvédelem, és mindkettőt mi fejlesztjük. Így mindenki ugyanolyan feltételekkel játszik.</p></div>
+<div><h3>Nem Pay2Win</h3><p>A SolarCenterben vásárolható tartalom kényelmi vagy kozmetikai. Minden komoly előny elérhető fizetés nélkül, játékkal is.</p></div>
+<div><h3>Elérhető staff</h3><p>Ha kérdésed van vagy bajba kerültél, a staffot Discordon és a játékban is eléred.</p></div>
+<div><h3>Sűrű frissítések</h3><p>A kliens és a szerverek sokat változnak. Hogy mi jött mostanában, lejjebb, az Újdonságoknál látod.</p></div>
+<div><h3><a href="https://center.solaryn.hu">SolarCenter</a></h3><p>Fiók, rang, PrémiumPont, skin és vásárlás, ugyanazzal a fiókkal, mint a launcherben.</p></div>
+</div>
+</div>
+</section>
+<section id="kliens" class="sec">
+<div class="wrap">
+<div class="split">
+<div>
+<h2 class="sec-title">SolarClient</h2>
+<p class="sec-lead">Nem kell jelszót beírnod a játékban, a kliensben töltött időért PrémiumPontot kapsz, és megvannak a kozmetikák, a barátlista és a beépített optimalizáció.</p>
+<div class="client-dl">
+<a class="btn-glow" href="https://api.solaryn.hu:25572/updates/download-latest" rel="noopener noreferrer"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M12 3v12M7 10.5l5 5 5-5M4 20h16"/></svg>Kliens letöltése</a>
+<p class="client-note"><b data-live="version">SolarClient</b><br><span data-live="details">Windows 10/11, 64 bit, a telepítő kb. 80 MB, a játékfájlokat az első indításkor tölti le.</span></p>
+</div>
+<p class="quiet">Futtasd a telepítőt, jelentkezz be a Solaryn-fiókoddal (vagy regisztrálj a launcherben), és nyomd meg a Játék gombot. A többit a launcher letölti, és rácsatlakoztat a hálózatra.</p>
+</div>
+<figure class="shot"><img src="assets/launcher-preview.jpg" alt="A Solaryn Launcher kezdőlapja" width="1180" height="720" loading="lazy" decoding="async"></figure>
+</div>
+<h3 class="sub-title">Öt verzió közül választhatsz</h3>
+<p class="sub-note">Mindegyikkel ugyanarra a hálózatra lépsz be, a launcherben bármikor válthatsz.</p>
+<div class="vers card"><table>
+<thead><tr><th scope="col">Verzió</th><th scope="col">Harc</th><th scope="col">Gépigény</th><th scope="col">Shaderek</th><th scope="col">Extra</th><th scope="col">Neked való, ha...</th></tr></thead>
+<tbody>
+<tr><th scope="row"><b class="ver-n">26.3</b><span class="ver-b">Fabric · új</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="3"><i></i><i></i><i></i></span> Közepes-erős</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Sodium, Lithium, FerriteCore, Zoom, Freelook, a legújabb blokkok</td><td data-th="Neked való, ha...">a Minecraft legfrissebb kiadásával játszanál</td></tr>
+<tr><th scope="row"><b class="ver-n">1.21.5</b><span class="ver-b">Fabric</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="3"><i></i><i></i><i></i></span> Közepes-erős</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Sodium, Lithium, FerriteCore, Zoom, Freelook</td><td data-th="Neked való, ha...">modern élményt szeretnél, stabil és bevált modokkal</td></tr>
+<tr><th scope="row"><b class="ver-n">1.19.4</b><span class="ver-b">Fabric</span></th><td data-th="Harc">Modern (töltődő ütés)</td><td data-th="Gépigény"><span class="meter" data-level="2"><i></i><i></i><i></i></span> Közepes</td><td data-th="Shaderek">Igen</td><td data-th="Extra">Motion Blur, Color Saturation, Zoom, Freelook</td><td data-th="Neked való, ha...">modern élményt szeretnél, közepes gépen is</td></tr>
+<tr><th scope="row"><b class="ver-n">1.8.9</b><span class="ver-b">Legacy Fabric</span></th><td data-th="Harc">Klasszikus 1.8-as</td><td data-th="Gépigény"><span class="meter" data-level="1"><i></i><i></i><i></i></span> Alacsony</td><td data-th="Shaderek">Nincs</td><td data-th="Extra">Zoom, Phosphor-Legacy fényoptimalizálás</td><td data-th="Neked való, ha...">a régi PvP-t szereted, vagy gyengébb a géped</td></tr>
+<tr><th scope="row"><b class="ver-n">1.12.2</b><span class="ver-b">Legacy Fabric</span></th><td data-th="Harc">Töltődő ütés, pajzzsal</td><td data-th="Gépigény"><span class="meter" data-level="1"><i></i><i></i><i></i></span> Alacsony</td><td data-th="Shaderek">Nincs</td><td data-th="Extra">Phosphor-Legacy, FPS Plus, Ksyxis, Zoom</td><td data-th="Neked való, ha...">a retro hangulat kell, de több tartalommal</td></tr>
+</tbody>
+</table></div>
+<h3 class="sub-title">Mi van a kliensben?</h3>
+<ul class="mods">
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 16h5v4H4zM15 14h5v4h-5z"/><path class="ico-l" d="M9 20H4v-4h5zM20 18h-5v-4h5zM9 20V6l11-2v14M9 10l11-2"/></svg><h4>Zene modul</h4><p>Az épp szóló dal borítóval, idősávval és sorról sorra szinkronizált dalszöveggel. Megy Spotifyjal, YouTube-bal, Apple Musickal és böngészőből is. A dalszöveg elytrázás közben akár előtted is lebeghet a világban.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 5h5l3 3 3-3h5v7l-8 8-8-8z"/><path class="ico-l" d="M4 5h5l3 3 3-3h5v7l-8 8-8-8z"/></svg><h4>Szívek és sebzésszámok</h4><p>Az élet a fejek fölött szívekként vagy számmal. Ütéskor lebegő szám mutatja, mennyit sebeztél, saját színekkel, kritikus ütésnél és ölésnél kiemelve.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 9h6v6H9z"/><path class="ico-l" d="M5 5h14v14H5zM12 2v6M12 16v6M2 12h6M16 12h6"/></svg><h4>Saját célkereszt</h4><p>Rajzold meg egy 17×17-es rácson. Van radír, tükrözés, minták és előnézet.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M3 11L21 3l-7 18-3-7z"/><path class="ico-l" d="M3 11L21 3l-7 18-3-7zM11 14l10-11"/></svg><h4>Gyorsüzenetek</h4><p>Egy gombhoz, akár az egér oldalgombjaihoz kész üzenetet vagy parancsot rendelhetsz.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M6 3h12v7H6z"/><path class="ico-l" d="M6 3h12v18H6zM6 10h12M12 3v7"/></svg><h4>Billentyű- és egér-kijelző</h4><p>Mutatja a lenyomott gombokat, és azt is, merre mozgatod az egeret.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 20l9-9 2 2-9 9z"/><path class="ico-l" d="M20 7l-3 3-3-3 3-3a5 5 0 0 0-6 6.5L4 17.5 6.5 20l7-7A5 5 0 0 0 20 7z"/></svg><h4>HUD-szerkesztő</h4><p>Minden modult oda teszel, ahová akarod, és újraindítás után is ott marad.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 10h6v6H9z"/><path class="ico-l" d="M3 7h5l2-3h4l2 3h5v13H3zM9 10h6v6H9z"/></svg><h4>Flashback és Replay Mod</h4><p>Rögzítsd a meneteidet, nézd vissza szabad kamerával, és vágj belőlük videót.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 9h11v11H4z"/><path class="ico-l" d="M4 9h4V5h4v4h3v4h4v4h-4v3H4z"/></svg><h4>Több mint 200 bővítmény</h4><p>Modok, textúracsomagok és shaderek, a launcherből telepítve. Ha kettő nem megy együtt, a launcher szól.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M9 3h6v10H9z"/><path class="ico-l" d="M9 3h6v10H9zM5 10v6h14v-6M12 16v5M8 21h8"/></svg><h4>Hangchat és fordító</h4><p>A Simple Voice Chat és a Translator bővítményként telepíthető.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/></svg><h4>Statisztikák</h4><p>Játékidő, sorozatok, napszak- és napi bontás, jelvények a launcherben.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M3 15l5-5 5 5 3-3 5 5v3H3z"/><path class="ico-l" d="M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M15 8h2"/></svg><h4>Galéria és naplónéző</h4><p>A képernyőképeid egy helyen. A naplóban a kényes adatok automatikusan el vannak rejtve.</p></li>
+<li><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-f" d="M4 18l9-9 2 2-9 9z"/><path class="ico-l" d="M4 18l9-9 2 2-9 9zM17 3v4M15 5h4M20 11v3M18.5 12.5h3"/></svg><h4>Beállító varázsló</h4><p>Első indításkor előnézetekkel segít választani: verzió, HUD-modulok, kliensszín, teljesítmény.</p></li>
+</ul>
+</div>
+</section>
+<section id="ujdonsagok" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<h2 class="sec-title">Újdonságok</h2>
+<p class="sec-lead">A launcher magától frissít. Ezek jöttek mostanában.</p>
+</div>
+<div id="changelog"><p class="quiet">A frissítési napló a launcherben is elérhető.</p></div>
+<button type="button" class="btn-outline log-more" id="changelogMore" hidden>Régebbi frissítések</button>
+</div>
+</section>
+<section id="solarcenter" class="sec">
+<div class="wrap">
+<div class="split">
+<div>
+<h2 class="sec-title">Rangok és SolarCenter</h2>
+<p class="sec-lead">A SolarCenterben kezeled a fiókodat, a skined és a PrémiumPontodat, és ott vehetsz rangot is. Minden, ami pénzbe kerül, kényelmi vagy kozmetikai: játszani és érvényesülni fizetés nélkül is lehet.</p>
+<div class="cta"><a href="https://center.solaryn.hu" class="btn-glow">SolarCenter megnyitása</a><a href="https://center.solaryn.hu/?register=1" class="btn-outline">Regisztráció</a></div>
+</div>
+<div id="bundleSlot" hidden></div>
+</div>
+<div class="ranks" id="ranks" hidden></div>
+</div>
+</section>
+<section id="csapat" class="sec">
+<div class="wrap">
+<div class="sec-head"><h2 class="sec-title">Tulajdonosok</h2></div>
+<div class="team">
+<article class="member card">
+<div class="member-stage"><canvas data-skin="assets/team/kisskorboy.png" width="300" height="400" role="img" aria-label="Kisskorboy karaktere, húzással forgatható"></canvas></div>
+<h3 class="member-name"><a href="https://kisskorboy.hu" target="_blank" rel="noopener noreferrer">Kisskorboy</a></h3>
+<p class="member-role">Fejlesztés, technikai háttér</p>
+<p class="member-bio">Több éve vagyok fejlesztő, és rengeteg projektben vettem már részt. Saját játékom is van, ami az <strong>Overclock</strong> névre hallgat, és saját böngészőm is, ami a <strong>Tracer</strong> nevet viseli. A Solarynon a fejlesztésért és a technikai háttérért felelek, hogy minden gyorsan, stabilan és biztonságosan fusson.</p>
+<div class="member-links">
+<a href="https://kisskorboy.hu" target="_blank" rel="noopener noreferrer">kisskorboy.hu</a>
+<a href="https://overclockgame.hu" target="_blank" rel="noopener noreferrer">overclockgame.hu</a>
+<a href="https://tracerweb.hu" target="_blank" rel="noopener noreferrer">tracerweb.hu</a>
+</div>
+</article>
+<article class="member card">
+<div class="member-stage"><canvas data-skin="assets/team/imperiussss.png" width="300" height="400" role="img" aria-label="Imperiussss karaktere, húzással forgatható"></canvas></div>
+<h3 class="member-name"><a href="https://imperius.hu" target="_blank" rel="noopener noreferrer">Imperiussss</a></h3>
+<p class="member-role">Tartalomgyártás, közösség</p>
+<p class="member-bio">Több éve készítek videókat, a YouTube-csatornámon már <strong>15 ezer feliratkozó</strong> követ, és mellette ugyanennyi ideje fejlesztek is. A Solarynon a fejlesztés mellett a közösségért és a tartalmakért felelek.</p>
+<div class="member-links">
+<a href="https://imperius.hu" target="_blank" rel="noopener noreferrer">imperius.hu</a>
+</div>
+</article>
+<article class="member card">
+<div class="member-stage"><canvas data-skin="assets/team/distance.png" width="300" height="400" role="img" aria-label="Distance karaktere, húzással forgatható"></canvas></div>
+<h3 class="member-name">Distance</h3>
+<p class="member-role">Pénzügy, jog, gazdaság</p>
+<p class="member-bio">Én vezetem a Solaryn pénzügyeit és jogi ügyeit, és én szabályozom a szerver gazdaságát, hogy minden átlátható, szabályos és kiegyensúlyozott maradjon, a játékon belül és azon kívül is.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="gyik" class="sec">
+<div class="wrap">
+<div class="split top">
+<div class="faq-side">
+<h2 class="sec-title">Gyakori kérdések</h2>
+<input type="search" id="faqSearch" placeholder="Keresés a kérdések között" aria-label="Keresés a kérdések között" autocomplete="off">
+<p class="faq-none" id="faqNone" hidden>Erre nincs kész válaszunk. Kérdezz minket a <a href="https://dc.solaryn.hu" target="_blank" rel="noopener noreferrer">Discordon</a>.</p>
+</div>
+<div class="faq-list" id="faqList">
+<details class="faq-item" name="gyik"><summary>Hogyan tudok csatlakozni a Solarynra?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>Kétféleképpen. <strong>SolarClienttel:</strong> töltsd le a launchert, jelentkezz be a Solaryn-fiókoddal, és nyomd meg a Játék gombot, minden mást elintéz. <strong>Bármilyen más Minecrafttal</strong> (eredeti, tört, Lunar stb.): add hozzá a <strong>play.solaryn.hu</strong> szervert, és lépj fel. Ha már van SolarCenter-fiókod, ugyanazzal a névvel lépj fel, és írd be a chatbe a jelszavadat (ha bekapcsoltad, utána a kétlépcsős kódot és a biztonsági kódot is). Ha új vagy, a játékban is regisztrálhatsz: a <strong>/register &lt;jelszó&gt; &lt;jelszó&gt;</strong> paranccsal játékbeli fiókot kapsz, amit később a SolarCenterben ugyanazzal a névvel Solaryn-fiókká véglegesíthetsz.</p></details>
+<details class="faq-item" name="gyik"><summary>Csatlakozhatok más klienssel is (pl. FyreMC, Lunar, Badlion, vanilla)?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p><strong>Igen.</strong> A play.solaryn.hu címen bármilyen, csalásra nem alkalmas Minecraft-klienssel felléphetsz (eredetivel és törttel is). A fiókodat a játékosneved azonosítja: SolarCenter-fiókkal a Center-jelszavadat írod be a chatbe, új névvel pedig a játékban regisztrálhatsz (/register). A szervereken saját anticheat (Eclipse) fut, a csaló kliensek használata ugyanúgy kitiltással jár.</p></details>
+<details class="faq-item" name="gyik"><summary>Miért érdemes mégis a SolarClientet használni?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>A kliensben nem kell jelszót beírnod a játékban, a SolarClienttel töltött időért és a kliens-jutalmakért PrémiumPontot kapsz (ezeket a launcher Statisztika lapján látod), és csak itt működnek a kozmetikák, a barátlista, a jelvények és a beépített optimalizáció.</p></details>
+<details class="faq-item" name="gyik"><summary>Milyen Minecraft verzió és fiók kell?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>A SolarClient launcher feltelepíti a megfelelő verziót és a szükséges modokat. Más klienssel 1.8-tól a legújabb verzióig bármelyikkel csatlakozhatsz (a legjobb élményt a legújabb verzió adja). Mindkét esetben egy Solaryn-fiók kell, amit ingyen regisztrálhatsz a SolarCenterben.</p></details>
+<details class="faq-item" name="gyik"><summary>Ingyenes a szerver?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>Igen, teljesen ingyenes és nem pay2win. A SolarCenterben vehetsz rangot, kozmetikát és PrémiumPontot, de ezek csak kényelmi vagy kozmetikai előnyök. Fizetés nélkül, játékkal is érvényesülhetsz.</p></details>
+<details class="faq-item" name="gyik"><summary>Mit csináljak, ha nem tudok csatlakozni?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>Nézd meg, hogy a launcher legfrissebb verzióját használod-e, indítsd újra, és ellenőrizd az internetkapcsolatod. Ha így sem megy, keress minket a Discordon.</p></details>
+<details class="faq-item" name="gyik"><summary>Hogyan lehetek staff/moderátor?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>A tagfelvétel időszakos, a Discordon hirdetjük meg, úgyhogy ott figyeld a bejelentéseket.</p></details>
+<details class="faq-item" name="gyik"><summary>Hol tudom nyomon követni a fiókom, rangom és statisztikáim?<svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M6 9l6 6 6-6"/></svg></summary><p>A SolarCenterben. Ott van a rangod, a PrémiumPont-egyenleged, a játékidőd, a barátaid és a jelvényeid.</p></details>
+</div>
+</div>
+<div class="socials" id="kozosseg">
+<a href="https://dc.solaryn.hu" class="social" target="_blank" rel="noopener noreferrer" style="--sc:#5865f2"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M19.5 5.4A17 17 0 0 0 15.3 4l-.5 1.1a15 15 0 0 0-5.6 0L8.7 4a17 17 0 0 0-4.2 1.4C1.8 9.4 1.1 13.3 1.5 17.1A17 17 0 0 0 6.7 19.7l1.1-1.8-1.7-.8.4-.3c3.3 1.5 7.7 1.5 11 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.5-.7-8.3-3-11.7zM8.4 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2zm7.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2z"/></svg><b>Discord</b><small>Közösség, ticketek, hírek</small></a>
+<a href="https://www.youtube.com/@SolarynNetwork" class="social" target="_blank" rel="noopener noreferrer" style="--sc:#ff3d3d"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M4 5h16l2 2v10l-2 2H4l-2-2V7zm6 3.5v7l6-3.5z"/></svg><b>YouTube</b><small>Videók, trailerek, frissítések</small></a>
+<a href="https://www.instagram.com/solarynnetwork/" class="social" target="_blank" rel="noopener noreferrer" style="--sc:#e4508f"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M7 3h10l4 4v10l-4 4H7l-4-4V7zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17 7h.01"/></svg><b>Instagram</b><small>Képek, hírek, eventek</small></a>
+<a href="https://www.tiktok.com/@solaryn.network" class="social" target="_blank" rel="noopener noreferrer" style="--sc:#25c9d0"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M14 3v12.5a4 4 0 1 1-4-4M14 3c.5 3 2.5 5 5.5 5"/></svg><b>TikTok</b><small>Rövid klipek a szerverről</small></a>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<a href="#kezdolap" class="foot-brand"><img src="assets/solaryn-icon-96.png" alt="" width="30" height="30">Solaryn Network</a>
+<p>Magyar Minecraft-hálózat saját játékmódokkal és saját klienssel.</p>
+<div class="foot-social"><a class="icon-btn" href="https://dc.solaryn.hu" target="_blank" rel="noopener noreferrer" aria-label="Discord"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M19.5 5.4A17 17 0 0 0 15.3 4l-.5 1.1a15 15 0 0 0-5.6 0L8.7 4a17 17 0 0 0-4.2 1.4C1.8 9.4 1.1 13.3 1.5 17.1A17 17 0 0 0 6.7 19.7l1.1-1.8-1.7-.8.4-.3c3.3 1.5 7.7 1.5 11 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.5-.7-8.3-3-11.7zM8.4 14.8c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2zm7.2 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2z"/></svg></a><a class="icon-btn" href="https://www.youtube.com/@SolarynNetwork" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M4 5h16l2 2v10l-2 2H4l-2-2V7zm6 3.5v7l6-3.5z"/></svg></a><a class="icon-btn" href="https://www.instagram.com/solarynnetwork/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M7 3h10l4 4v10l-4 4H7l-4-4V7zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17 7h.01"/></svg></a><a class="icon-btn" href="https://www.tiktok.com/@solaryn.network" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="ico px-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path class="ico-l" d="M14 3v12.5a4 4 0 1 1-4-4M14 3c.5 3 2.5 5 5.5 5"/></svg></a></div>
+</div>
+<div class="foot-col"><h3>Oldalak</h3><a href="#jatekmodok">Játékmódok</a><a href="#csapat">Tulajdonosok</a><a href="#gyik">GYIK</a><a href="solarnet/">SolarNet partnerprogram</a></div>
+<div class="foot-col"><h3>Fiók és bolt</h3><a href="https://center.solaryn.hu">SolarCenter</a><a href="szabalyzat/">Játékszabályzat</a><button type="button" data-open="studio">Testreszabás</button><button type="button" data-open="quests">Felfedezések</button></div>
+<div class="foot-col"><h3>Jogi</h3><a href="jogi/#impresszum">Impresszum</a><a href="jogi/#aszf">ÁSZF</a><a href="jogi/#adatkezeles">Adatvédelem</a></div>
+</div>
+<div class="foot-bottom"><span>© 2026 Solaryn Network. Minden jog fenntartva.</span><span lang="en">Disclaimer: Solaryn is not in any way affiliated with or supported by Minecraft, Mojang AB and/or Microsoft.</span></div>
+</div>
+</footer>
+<script src="icons.js?v=01bfceda4b" defer></script>
+<script src="scene.js?v=01bfceda4b" defer></script>
+<script src="site.js?v=01bfceda4b" defer></script>
 </body>
-
 </html>
